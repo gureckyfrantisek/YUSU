@@ -1,0 +1,665 @@
+﻿path;fid;layer;photoinspec;expla;expla_text;state;state_text;confirmed;confirmed_text;area;longcoord;latcoord;dateinspec
+images/5_degradace_materialu/288_692d63f5f1d1a82ee6a2f6ff.jpeg;288;202407411;692d63f5f1d1a82ee6a2f6ff;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;14.921011;50.418525;2025-12-01
+images/5_degradace_materialu/317_698f11647a951f313b2a91c9.jpg;317;202514901;698f11647a951f313b2a91c9;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;1.1;14.660608;50.175285;2026-02-13
+images/1_netesny_svar_spoj/318_698f00487a951f313b2a9123.jpg;318;202514901;698f00487a951f313b2a9123;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.2;14.661438;50.175335;2026-02-13
+images/1_netesny_svar_spoj/325_698f05817a951f313b2a9146.jpg;325;202514901;698f05817a951f313b2a9146;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;2;14.661787;50.175295;2026-02-13
+images/1_netesny_svar_spoj/323_698f043d7a951f313b2a913e.jpg;323;202514901;698f043d7a951f313b2a913e;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;1.9;14.661702;50.175289;2026-02-13
+images/5_degradace_materialu/326_698f060e7a951f313b2a914a.jpg;326;202514901;698f060e7a951f313b2a914a;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0.3;14.66182;50.175313;2026-02-13
+images/2_mechanicka_porucha_poskozeni/328_698f07277a951f313b2a9164.jpg;328;202514901;698f07277a951f313b2a9164;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0.2;14.661962;50.175331;2026-02-13
+images/5_degradace_materialu/336_698f0dae7a951f313b2a91ba.jpg;336;202514901;698f0dae7a951f313b2a91ba;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;2;Pozorovat;3.2;14.662567;50.175138;2026-02-13
+images/5_degradace_materialu/337_698f0abf7a951f313b2a918c.jpg;337;202514901;698f0abf7a951f313b2a918c;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0.6;14.662138;50.17495;2026-02-13
+images/5_degradace_materialu/335_698f0ca27a951f313b2a91af.jpg;335;202514901;698f0ca27a951f313b2a91af;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;2;Pozorovat;0.2;14.662528;50.175135;2026-02-13
+images/1_netesny_svar_spoj/349_698f13ea7a951f313b2a91d8.jpg;349;202514901;698f13ea7a951f313b2a91d8;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;18.7;14.6611;50.174421;2026-02-13
+images/5_degradace_materialu/338_698f0bc87a951f313b2a91a9.jpg;338;202514901;698f0bc87a951f313b2a91a9;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;2;Pozorovat;0.2;14.661675;50.174881;2026-02-13
+images/5_degradace_materialu/350_698f11fe7a951f313b2a91d1.jpg;350;202514901;698f11fe7a951f313b2a91d1;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;46.7;14.661069;50.174544;2026-02-13
+images/1_netesny_svar_spoj/355_698f065b7a951f313b2a9150.jpg;355;202514901;698f065b7a951f313b2a9150;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;11.4;14.660554;50.17427;2026-02-13
+images/1_netesny_svar_spoj/351_698f0f717a951f313b2a91c4.jpg;351;202514901;698f0f717a951f313b2a91c4;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;1;14.660818;50.17451;2026-02-13
+images/1_netesny_svar_spoj/359_698f01ad7a951f313b2a9137.jpg;359;202514901;698f01ad7a951f313b2a9137;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.5;14.660491;50.174031;2026-02-13
+images/3_spatne_zpracovany_detail/366_698f04b47a951f313b2a9143.jpg;366;202514901;698f04b47a951f313b2a9143;3;Špatně zpracovaný detail;2;Mechanická porucha;1;Opravit;0.5;14.660541;50.174243;2026-02-13
+images/1_netesny_svar_spoj/364_698f01807a951f313b2a9131.jpg;364;202514901;698f01807a951f313b2a9131;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.4;14.660557;50.174181;2026-02-13
+images/2_mechanicka_porucha_poskozeni/365_698f00367a951f313b2a911c.jpg;365;202514901;698f00367a951f313b2a911c;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;2.2;14.660527;50.174216;2026-02-13
+images/1_netesny_svar_spoj/367_698eff247a951f313b2a9108.jpg;367;202514901;698eff247a951f313b2a9108;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.3;14.660502;50.174258;2026-02-13
+images/1_netesny_svar_spoj/371_698efc827a951f313b2a9100.jpg;371;202514901;698efc827a951f313b2a9100;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.2;14.660391;50.174165;2026-02-13
+images/5_degradace_materialu/372_698efc2b7a951f313b2a90fb.jpg;372;202514901;698efc2b7a951f313b2a90fb;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0.1;14.660395;50.17415;2026-02-13
+images/1_netesny_svar_spoj/377_698f16017a951f313b2a91e0.jpg;377;202514901;698f16017a951f313b2a91e0;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.3;14.65993;50.174432;2026-02-13
+images/1_netesny_svar_spoj/379_698efe0b7a951f313b2a9105.jpg;379;202514901;698efe0b7a951f313b2a9105;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;5.5;14.660357;50.17421;2026-02-13
+images/2_mechanicka_porucha_poskozeni/378_698eff8a7a951f313b2a910f.jpg;378;202514901;698eff8a7a951f313b2a910f;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;1.6;14.660298;50.174173;2026-02-13
+images/1_netesny_svar_spoj/375_698effac7a951f313b2a9114.jpg;375;202514901;698effac7a951f313b2a9114;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.1;14.660351;50.174151;2026-02-13
+images/5_degradace_materialu/380_698f07f87a951f313b2a9178.jpg;380;202514901;698f07f87a951f313b2a9178;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0.3;14.660492;50.174321;2026-02-13
+images/2_mechanicka_porucha_poskozeni/381_698f07c17a951f313b2a9173.jpg;381;202514901;698f07c17a951f313b2a9173;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0.3;14.660462;50.174326;2026-02-13
+images/2_mechanicka_porucha_poskozeni/388_698f08e27a951f313b2a9180.jpg;388;202514901;698f08e27a951f313b2a9180;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0.2;14.660398;50.174402;2026-02-13
+images/2_mechanicka_porucha_poskozeni/383_698f0dbe7a951f313b2a91bf.jpg;383;202514901;698f0dbe7a951f313b2a91bf;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0.4;14.66047;50.174509;2026-02-13
+images/2_mechanicka_porucha_poskozeni/389_698f0a387a951f313b2a9183.jpg;389;202514901;698f0a387a951f313b2a9183;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;9.9;14.660354;50.174367;2026-02-13
+images/1_netesny_svar_spoj/390_698f075a7a951f313b2a916e.jpg;390;202514901;698f075a7a951f313b2a916e;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.9;14.660358;50.174322;2026-02-13
+images/2_mechanicka_porucha_poskozeni/392_698f06907a951f313b2a9155.jpg;392;202514901;698f06907a951f313b2a9155;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0.7;14.660332;50.174241;2026-02-13
+images/2_mechanicka_porucha_poskozeni/393_698f08bb7a951f313b2a917c.jpg;393;202514901;698f08bb7a951f313b2a917c;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0.2;14.660421;50.174377;2026-02-13
+images/1_netesny_svar_spoj/391_698f070c7a951f313b2a915f.jpg;391;202514901;698f070c7a951f313b2a915f;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.4;14.660359;50.174254;2026-02-13
+images/2_mechanicka_porucha_poskozeni/394_698f06b37a951f313b2a915a.jpg;394;202514901;698f06b37a951f313b2a915a;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;1.8;14.660281;50.174225;2026-02-13
+images/1_netesny_svar_spoj/395_698f0d127a951f313b2a91b5.jpg;395;202514901;698f0d127a951f313b2a91b5;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;1.5;14.660419;50.174445;2026-02-13
+images/1_netesny_svar_spoj/396_698f0a6a7a951f313b2a9187.jpg;396;202514901;698f0a6a7a951f313b2a9187;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.2;14.660335;50.174403;2026-02-13
+images/1_netesny_svar_spoj/397_698f0afd7a951f313b2a9192.jpg;397;202514901;698f0afd7a951f313b2a9192;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.3;14.660296;50.174399;2026-02-13
+images/1_netesny_svar_spoj/398_698f0b307a951f313b2a9197.jpg;398;202514901;698f0b307a951f313b2a9197;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;4.1;14.660248;50.174463;2026-02-13
+images/2_mechanicka_porucha_poskozeni/403_698f15687a951f313b2a91db.jpg;403;202514901;698f15687a951f313b2a91db;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;2.6;14.659616;50.174449;2026-02-13
+images/1_netesny_svar_spoj/401_698f0b537a951f313b2a919d.jpg;401;202514901;698f0b537a951f313b2a919d;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.3;14.660108;50.174442;2026-02-13
+images/5_degradace_materialu/426_69bc03b054cd9840fcfe66d3.jpg;426;202201801;69bc03b054cd9840fcfe66d3;5;Degradace materiálu;1;Místo k pozorování;3;Opraveno;46.6;15.028685;50.776367;2026-03-19
+images/1_netesny_svar_spoj/427_69bc00e954cd9840fcfe66c4.jpg;427;202201801;69bc00e954cd9840fcfe66c4;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;11.1;15.028758;50.776356;2026-03-19
+images/5_degradace_materialu/428_69bbed2d54cd9840fcfe6659.jpg;428;202201801;69bbed2d54cd9840fcfe6659;5;Degradace materiálu;1;Místo k pozorování;3;Opraveno;6.7;15.028696;50.776319;2026-03-19
+images/5_degradace_materialu/430_69bbf21354cd9840fcfe6678.jpg;430;202201801;69bbf21354cd9840fcfe6678;5;Degradace materiálu;1;Místo k pozorování;3;Opraveno;5.3;15.028739;50.776317;2026-03-19
+images/5_degradace_materialu/429_69bbee9754cd9840fcfe6668.jpg;429;202201801;69bbee9754cd9840fcfe6668;5;Degradace materiálu;1;Místo k pozorování;3;Opraveno;20.3;15.028714;50.776318;2026-03-19
+images/5_degradace_materialu/431_69bbf57854cd9840fcfe6689.jpg;431;202201801;69bbf57854cd9840fcfe6689;5;Degradace materiálu;1;Místo k pozorování;3;Opraveno;6;15.028774;50.776315;2026-03-19
+images/5_degradace_materialu/432_69bbf90554cd9840fcfe6697.jpg;432;202201801;69bbf90554cd9840fcfe6697;5;Degradace materiálu;1;Místo k pozorování;3;Opraveno;17.8;15.028785;50.776311;2026-03-19
+images/5_degradace_materialu/434_69bbfea554cd9840fcfe66b6.jpg;434;202201801;69bbfea554cd9840fcfe66b6;5;Degradace materiálu;1;Místo k pozorování;3;Opraveno;22.4;15.028763;50.776346;2026-03-19
+images/5_degradace_materialu/433_69bbfc3454cd9840fcfe66a8.jpg;433;202201801;69bbfc3454cd9840fcfe66a8;5;Degradace materiálu;1;Místo k pozorování;3;Opraveno;1.2;15.028796;50.776309;2026-03-19
+images/5_degradace_materialu/435_69bc058254cd9840fcfe66e1.jpg;435;202201801;69bc058254cd9840fcfe66e1;5;Degradace materiálu;1;Místo k pozorování;3;Opraveno;1.3;15.028708;50.7764;2026-03-19
+images/1_netesny_svar_spoj/438_6a1d848aa4b6e75f55f7c538.jpg;438;202201801;6a1d848aa4b6e75f55f7c538;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0.1;15.02903;50.776556;2026-06-01
+images/5_degradace_materialu/436_69bc07a054cd9840fcfe66ed.jpg;436;202201801;69bc07a054cd9840fcfe66ed;5;Degradace materiálu;1;Místo k pozorování;3;Opraveno;0.5;15.02872;50.77643;2026-03-19
+images/1_netesny_svar_spoj/437_6a1d82cca4b6e75f55f7c52a.jpg;437;202201801;6a1d82cca4b6e75f55f7c52a;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0.1;15.029054;50.776576;2026-06-01
+images/5_degradace_materialu/440_6a1d88b6a4b6e75f55f7c554.jpg;440;202201801;6a1d88b6a4b6e75f55f7c554;5;Degradace materiálu;1;Místo k pozorování;3;Opraveno;9.3;15.029008;50.776566;2026-06-01
+images/1_netesny_svar_spoj/439_6a1d86f2a4b6e75f55f7c543.jpg;439;202201801;6a1d86f2a4b6e75f55f7c543;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0.2;15.02909;50.776574;2026-06-01
+images/5_degradace_materialu/444_69aada8568973d55c133537a.jpg;444;202201801;69aada8568973d55c133537a;5;Degradace materiálu;1;Místo k pozorování;3;Opraveno;75.5;15.028051;50.777251;2026-03-06
+images/5_degradace_materialu/446_69aadff668973d55c1335389.jpg;446;202201801;69aadff668973d55c1335389;5;Degradace materiálu;1;Místo k pozorování;3;Opraveno;13.7;15.028006;50.777221;2026-03-06
+images/5_degradace_materialu/453_6a1d7d74a4b6e75f55f7c515.jpg;453;202201801;6a1d7d74a4b6e75f55f7c515;5;Degradace materiálu;1;Místo k pozorování;3;Opraveno;10.9;15.029966;50.777507;2026-06-01
+images/5_degradace_materialu/449_69bc0f0554cd9840fcfe6708.jpg;449;202201801;69bc0f0554cd9840fcfe6708;5;Degradace materiálu;1;Místo k pozorování;3;Opraveno;3.2;15.028819;50.776319;2026-03-19
+images/5_degradace_materialu/454_6a1d79f9a4b6e75f55f7b32b.jpg;454;202201801;6a1d79f9a4b6e75f55f7b32b;5;Degradace materiálu;1;Místo k pozorování;3;Opraveno;10.7;15.029838;50.777551;2026-06-01
+images/1_netesny_svar_spoj/457_6a1d765aa4b6e75f55f7b312.jpg;457;202201801;6a1d765aa4b6e75f55f7b312;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0.9;15.029845;50.777559;2026-06-01
+images/1_netesny_svar_spoj/456_6a1d7905a4b6e75f55f7b31d.jpg;456;202201801;6a1d7905a4b6e75f55f7b31d;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0.3;15.029811;50.77755;2026-06-01
+images/5_degradace_materialu/458_6a1d754aa4b6e75f55f7b308.jpg;458;202201801;6a1d754aa4b6e75f55f7b308;5;Degradace materiálu;1;Místo k pozorování;3;Opraveno;21.1;15.02985;50.777562;2026-06-01
+images/1_netesny_svar_spoj/467_6a1d7b3da4b6e75f55f7b339.jpg;467;202201801;6a1d7b3da4b6e75f55f7b339;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0.2;15.029823;50.777547;2026-06-01
+images/5_degradace_materialu/468_69734deb75fb2dcd7a413068.jpg;468;202201801;69734deb75fb2dcd7a413068;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;2;Pozorovat;0;15.028404;50.777178;2026-01-23
+images/5_degradace_materialu/471_69a9848468973d55c1335100.jpg;471;2023094;69a9848468973d55c1335100;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;1.2;14.29598;50.053108;2026-03-05
+images/5_degradace_materialu/470_69a9825568973d55c13350ed.jpg;470;2023094;69a9825568973d55c13350ed;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;2;Pozorovat;0.09;14.295777;50.053105;2026-03-05
+images/5_degradace_materialu/472_69a9803368973d55c13350de.jpg;472;2023094;69a9803368973d55c13350de;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;2;Pozorovat;0.04;14.295937;50.05306;2026-03-05
+images/5_degradace_materialu/473_69a9980e68973d55c133512d.jpg;473;2023094;69a9980e68973d55c133512d;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;0.1;14.296379;50.053151;2026-03-05
+images/5_degradace_materialu/474_69a97f2068973d55c13350d8.jpg;474;2023094;69a97f2068973d55c13350d8;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;2;Pozorovat;0.05;14.296256;50.053062;2026-03-05
+images/5_degradace_materialu/475_69a9929668973d55c1335122.jpg;475;2023094;69a9929668973d55c1335122;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;0.43;14.296055;50.053103;2026-03-05
+images/5_degradace_materialu/478_69cd132327106501c314d6e8.jpg;478;2023094;69cd132327106501c314d6e8;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;0.19;14.296551;50.053071;2026-04-01
+images/5_degradace_materialu/479_69cd0a1927106501c314d6de.jpg;479;2023094;69cd0a1927106501c314d6de;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;0.66;14.296555;50.053071;2026-04-01
+images/5_degradace_materialu/481_69cd194d27106501c314d6f1.jpg;481;2023094;69cd194d27106501c314d6f1;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;0.25;14.296552;50.053071;2026-04-01
+images/5_degradace_materialu/498_69b9655354cd9840fcfe6503.jpeg;498;2023094;69b9655354cd9840fcfe6503;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;1.19;14.29661;50.052519;2026-03-17
+images/5_degradace_materialu/476_69a9835a68973d55c13350f5.jpg;476;2023094;69a9835a68973d55c13350f5;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;2;Pozorovat;0.04;14.295861;50.052913;2026-03-05
+images/5_degradace_materialu/505_69b96af554cd9840fcfe6555.jpg;505;2023094;69b96af554cd9840fcfe6555;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;0.63;14.296744;50.052399;2026-03-17
+images/5_degradace_materialu/501_69b94f0854cd9840fcfe64c0.jpg;501;2023094;69b94f0854cd9840fcfe64c0;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;0.92;14.296668;50.052362;2026-03-17
+images/5_degradace_materialu/499_69b968f054cd9840fcfe6545.jpg;499;2023094;69b968f054cd9840fcfe6545;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;0.15;14.296791;50.052375;2026-03-17
+images/5_degradace_materialu/502_69b9682054cd9840fcfe651a.jpg;502;2023094;69b9682054cd9840fcfe651a;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;0.43;14.296661;50.052362;2026-03-17
+images/1_netesny_svar_spoj/602_6a2128118dc3a20cd878ae22.jpg;602;2025156;6a2128118dc3a20cd878ae22;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;81.1;18.835978;49.215105;2026-05-28
+images/5_degradace_materialu/567_69a97c2a68973d55c13350ca.jpg;567;2023094;69a97c2a68973d55c13350ca;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;0.18;14.298781;50.052662;2026-03-05
+images/5_degradace_materialu/569_69a97be168973d55c13350bb.jpg;569;2023094;69a97be168973d55c13350bb;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;0.11;14.298192;50.052618;2026-03-05
+images/1_netesny_svar_spoj/604_6a1d48be5c227a44b571b524.jpg;604;2025156;6a1d48be5c227a44b571b524;1;Netěsný svár/spoj;6;Opraveno;1;Opravit;3.6;18.837054;49.214823;2026-09-11
+images/1_netesny_svar_spoj/603_6a1d48fb5c227a44b571b530.jpg;603;2025156;6a1d48fb5c227a44b571b530;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;82;18.836674;49.214936;2026-05-28
+images/1_netesny_svar_spoj/606_6a212a5c8dc3a20cd878ae55.jpg;606;2025156;6a212a5c8dc3a20cd878ae55;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;6;18.835568;49.214616;2026-05-28
+images/1_netesny_svar_spoj/605_6a21293c8dc3a20cd878ae37.jpg;605;2025156;6a21293c8dc3a20cd878ae37;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;932;18.836198;49.214617;2026-05-28
+images/5_degradace_materialu/566_69b94d000a8b5c4ea3c12f64.jpg;566;2023094;69b94d000a8b5c4ea3c12f64;5;Degradace materiálu;2;Mechanická porucha;3;Opraveno;0.69;14.296649;50.052524;2026-03-17
+images/1_netesny_svar_spoj/607_6a212a398dc3a20cd878ae51.jpg;607;2025156;6a212a398dc3a20cd878ae51;1;Netěsný svár/spoj;2;Mechanická porucha;2;Pozorovat;8.2;18.835763;49.214587;2026-09-11
+images/1_netesny_svar_spoj/612_6a1d4c455c227a44b571b583.jpg;612;2025156;6a1d4c455c227a44b571b583;1;Netěsný svár/spoj;2;Mechanická porucha;2;Pozorovat;1413.4;18.83583;49.214263;2026-07-29
+images/1_netesny_svar_spoj/610_6a2129ed8dc3a20cd878ae4f.jpg;610;2025156;6a2129ed8dc3a20cd878ae4f;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;17.3;18.836306;49.21426;2026-05-28
+images/1_netesny_svar_spoj/616_6a212b498dc3a20cd878ae76.jpg;616;2025156;6a212b498dc3a20cd878ae76;1;Netěsný svár/spoj;2;Mechanická porucha;2;Pozorovat;1198.7;18.835672;49.213823;2026-07-29
+images/1_netesny_svar_spoj/617_6a212b228dc3a20cd878ae6e.jpg;617;2025156;6a212b228dc3a20cd878ae6e;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;1.2;18.836;49.213671;2026-05-28
+images/1_netesny_svar_spoj/620_6a212c408dc3a20cd878ae9c.jpg;620;2025156;6a212c408dc3a20cd878ae9c;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;2.8;18.835537;49.213614;2026-05-28
+images/1_netesny_svar_spoj/621_6a212c7b8dc3a20cd878aea5.jpg;621;2025156;6a212c7b8dc3a20cd878aea5;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;1.7;18.836208;49.213493;2026-05-28
+images/1_netesny_svar_spoj/623_6a212c6d8dc3a20cd878aea3.jpg;623;2025156;6a212c6d8dc3a20cd878aea3;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;1.4;18.836101;49.213368;2026-05-28
+images/1_netesny_svar_spoj/624_6a212c618dc3a20cd878aea1.jpg;624;2025156;6a212c618dc3a20cd878aea1;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;7.5;18.835941;49.213394;2026-05-28
+images/2_mechanicka_porucha_poskozeni/627_6a212c2d8dc3a20cd878ae9a.jpg;627;2025156;6a212c2d8dc3a20cd878ae9a;2;Mechanická porucha/poškození;2;Mechanická porucha;3;Opraveno;812.8;18.835094;49.213481;2026-05-28
+images/1_netesny_svar_spoj/631_6a212cf98dc3a20cd878aeb9.jpg;631;2025156;6a212cf98dc3a20cd878aeb9;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;15.1;18.835289;49.213057;2026-05-28
+images/1_netesny_svar_spoj/628_6a212c538dc3a20cd878ae9e.jpg;628;2025156;6a212c538dc3a20cd878ae9e;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;354.4;18.835921;49.213304;2026-05-28
+images/1_netesny_svar_spoj/634_6a1d61d55c227a44b571b5e3.jpg;634;2025156;6a1d61d55c227a44b571b5e3;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;1.4;18.834956;49.213004;2026-05-28
+images/1_netesny_svar_spoj/632_6a212cd38dc3a20cd878aeb2.jpg;632;2025156;6a212cd38dc3a20cd878aeb2;1;Netěsný svár/spoj;2;Mechanická porucha;2;Pozorovat;843.9;18.83538;49.21297;2026-07-29
+images/1_netesny_svar_spoj/633_6a212d0d8dc3a20cd878aebb.jpg;633;2025156;6a212d0d8dc3a20cd878aebb;1;Netěsný svár/spoj;2;Mechanická porucha;2;Pozorovat;0;18.834917;49.213031;2026-07-29
+images/5_degradace_materialu/635_6a212d5e8dc3a20cd878aec7.jpg;635;2025156;6a212d5e8dc3a20cd878aec7;5;Degradace materiálu;2;Mechanická porucha;3;Opraveno;4;18.834349;49.213023;2026-05-28
+images/1_netesny_svar_spoj/636_6a212ce08dc3a20cd878aeb5.jpg;636;2025156;6a212ce08dc3a20cd878aeb5;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;4.9;18.835434;49.2128;2026-05-28
+images/1_netesny_svar_spoj/637_6a212cb48dc3a20cd878aeae.jpg;637;2025156;6a212cb48dc3a20cd878aeae;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;3.7;18.835866;49.212677;2026-05-28
+images/1_netesny_svar_spoj/638_6a212eeb8dc3a20cd878aeec.jpg;638;2025156;6a212eeb8dc3a20cd878aeec;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;1302.7;18.835048;49.212577;2026-05-28
+images/1_netesny_svar_spoj/639_6a212dbe8dc3a20cd878aed1.jpg;639;2025156;6a212dbe8dc3a20cd878aed1;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;31.6;18.834211;49.212692;2026-05-28
+images/1_netesny_svar_spoj/640_6a212dcf8dc3a20cd878aed3.jpg;640;2025156;6a212dcf8dc3a20cd878aed3;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;134.5;18.83439;49.212632;2026-05-28
+images/2_mechanicka_porucha_poskozeni/642_6a1d31585c227a44b571b4f9.jpg;642;2025157;6a1d31585c227a44b571b4f9;2;Mechanická porucha/poškození;2;Mechanická porucha;3;Opraveno;4.9;18.833183;49.21299;2026-05-28
+images/1_netesny_svar_spoj/643_6a1d25495c227a44b571b4eb.jpg;643;2025157;6a1d25495c227a44b571b4eb;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;2.6;18.83145;49.213398;2026-05-28
+images/2_mechanicka_porucha_poskozeni/644_6a1d31425c227a44b571b4f5.jpg;644;2025157;6a1d31425c227a44b571b4f5;2;Mechanická porucha/poškození;2;Mechanická porucha;3;Opraveno;2.8;18.832085;49.213415;2026-05-28
+images/2_mechanicka_porucha_poskozeni/645_6a1d31335c227a44b571b4f2.jpg;645;2025157;6a1d31335c227a44b571b4f2;2;Mechanická porucha/poškození;2;Mechanická porucha;3;Opraveno;5.2;18.832064;49.213392;2026-05-28
+images/1_netesny_svar_spoj/647_6a1d31975c227a44b571b4ff.jpg;647;2025157;6a1d31975c227a44b571b4ff;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0.8;18.833268;49.213513;2026-05-28
+images/1_netesny_svar_spoj/646_6a1d317f5c227a44b571b4fd.jpg;646;2025157;6a1d317f5c227a44b571b4fd;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0.9;18.833439;49.213332;2026-05-28
+images/1_netesny_svar_spoj/650_6a1d25155c227a44b571b4e3.jpg;650;2025157;6a1d25155c227a44b571b4e3;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0.8;18.832257;49.213761;2026-05-28
+images/1_netesny_svar_spoj/648_6a1d31bc5c227a44b571b505.jpg;648;2025157;6a1d31bc5c227a44b571b505;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;3.1;18.833404;49.213668;2026-05-28
+images/1_netesny_svar_spoj/649_6a1d1f705c227a44b571b491.jpg;649;2025157;6a1d1f705c227a44b571b491;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;5.4;18.832454;49.213716;2026-05-28
+images/1_netesny_svar_spoj/651_6a1d25225c227a44b571b4e5.jpg;651;2025157;6a1d25225c227a44b571b4e5;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;4.5;18.832231;49.213766;2026-05-28
+images/1_netesny_svar_spoj/652_6a1d253c5c227a44b571b4e9.jpg;652;2025157;6a1d253c5c227a44b571b4e9;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0.6;18.831641;49.213784;2026-05-28
+images/2_mechanicka_porucha_poskozeni/653_6a1d32665c227a44b571b519.jpg;653;2025157;6a1d32665c227a44b571b519;2;Mechanická porucha/poškození;2;Mechanická porucha;3;Opraveno;0.7;18.832255;49.213905;2026-05-28
+images/2_mechanicka_porucha_poskozeni/654_6a1d31da5c227a44b571b507.jpg;654;2025157;6a1d31da5c227a44b571b507;2;Mechanická porucha/poškození;2;Mechanická porucha;3;Opraveno;7.3;18.83387;49.214342;2026-05-28
+images/1_netesny_svar_spoj/655_6a1d31ff5c227a44b571b50b.jpg;655;2025157;6a1d31ff5c227a44b571b50b;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0.7;18.833841;49.214371;2026-05-28
+images/1_netesny_svar_spoj/656_6a1d320e5c227a44b571b50e.jpg;656;2025157;6a1d320e5c227a44b571b50e;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0.4;18.833538;49.214441;2026-08-11
+images/2_mechanicka_porucha_poskozeni/658_6a1d32415c227a44b571b512.jpg;658;2025157;6a1d32415c227a44b571b512;2;Mechanická porucha/poškození;2;Mechanická porucha;3;Opraveno;3;18.832202;49.214795;2026-05-28
+images/5_degradace_materialu/717_69aae1a168973d55c133539a.jpg;717;202201801;69aae1a168973d55c133539a;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;0;15.028001;50.777221;2026-03-06
+images/5_degradace_materialu/718_69ab3a9468973d55c13353a4.jpg;718;2026037;69ab3a9468973d55c13353a4;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;0;15.157647;50.71602;2026-03-06
+images/5_degradace_materialu/719_69ab3ae768973d55c13353ac.jpg;719;2026037;69ab3ae768973d55c13353ac;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;0;15.157607;50.715983;2026-03-06
+images/5_degradace_materialu/720_69ab3b0a68973d55c13353b8.jpg;720;2026037;69ab3b0a68973d55c13353b8;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;0;15.157656;50.71598;2026-03-06
+images/5_degradace_materialu/660_69aab69568973d55c1335365.jpg;660;2026037;69aab69568973d55c1335365;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;0;15.157606;50.716021;2026-03-06
+images/5_degradace_materialu/751_69c0fa6d02b9c0ebc381f5a5.jpeg;751;2023094;69c0fa6d02b9c0ebc381f5a5;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;0;14.296555;50.053072;2026-03-23
+images/5_degradace_materialu/752_69c0fad502b9c0ebc381f5b0.jpeg;752;2023094;69c0fad502b9c0ebc381f5b0;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;0;14.296598;50.053109;2026-03-23
+images/5_degradace_materialu/753_69c0fb5202b9c0ebc381f5c4.jpeg;753;2023094;69c0fb5202b9c0ebc381f5c4;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;0;14.296601;50.053105;2026-03-23
+images/5_degradace_materialu/755_69cd08b827106501c314d6d4.jpg;755;2023094;69cd08b827106501c314d6d4;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;0;14.296545;50.053062;2026-04-01
+images/1_netesny_svar_spoj/756_69f068d1976cf2a12d20636f.jpg;756;2025129;69f068d1976cf2a12d20636f;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;18.1;18.537438;49.895043;2026-04-28
+images/5_degradace_materialu/754_69c0fba202b9c0ebc381f5da.jpeg;754;2023094;69c0fba202b9c0ebc381f5da;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;0;14.29655;50.053063;2026-03-23
+images/1_netesny_svar_spoj/758_69f0682d976cf2a12d206365.jpg;758;2025129;69f0682d976cf2a12d206365;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;6.6;18.537599;49.895076;2026-04-28
+images/1_netesny_svar_spoj/760_69f06f0e976cf2a12d20638b.jpg;760;2025129;69f06f0e976cf2a12d20638b;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;1.7;18.537778;49.894682;2026-04-28
+images/1_netesny_svar_spoj/761_69f07056976cf2a12d206390.jpg;761;2025129;69f07056976cf2a12d206390;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.8;18.5379;49.894641;2026-04-28
+images/2_mechanicka_porucha_poskozeni/763_69f06dd9976cf2a12d206386.jpg;763;2025129;69f06dd9976cf2a12d206386;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;3;18.537865;49.894777;2026-04-28
+images/5_degradace_materialu/764_69f06c5e976cf2a12d206381.jpg;764;2025129;69f06c5e976cf2a12d206381;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;4.7;18.53797;49.894847;2026-04-28
+images/2_mechanicka_porucha_poskozeni/766_69f06a16976cf2a12d206374.jpg;766;2025129;69f06a16976cf2a12d206374;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;1.2;18.538031;49.895011;2026-04-28
+images/1_netesny_svar_spoj/765_69f06bb8976cf2a12d206378.jpg;765;2025129;69f06bb8976cf2a12d206378;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;2.9;18.537977;49.894944;2026-04-28
+images/1_netesny_svar_spoj/768_69f0651b976cf2a12d206356.jpg;768;2025129;69f0651b976cf2a12d206356;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;4.7;18.537893;49.895162;2026-04-28
+images/1_netesny_svar_spoj/769_69f06199976cf2a12d206348.jpg;769;2025129;69f06199976cf2a12d206348;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;9.5;18.538178;49.895298;2026-04-28
+images/1_netesny_svar_spoj/770_69f05e9c976cf2a12d206341.jpg;770;2025129;69f05e9c976cf2a12d206341;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;47.5;18.538306;49.895381;2026-04-28
+images/5_degradace_materialu/772_69f07ce6976cf2a12d206472.jpg;772;2025129;69f07ce6976cf2a12d206472;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;88.8;18.539641;49.895107;2026-04-28
+images/5_degradace_materialu/771_69f078eb976cf2a12d206409.jpg;771;2025129;69f078eb976cf2a12d206409;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;575.3;18.539284;49.895054;2026-04-28
+images/5_degradace_materialu/774_69f07de3976cf2a12d206487.jpg;774;2025129;69f07de3976cf2a12d206487;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;44.3;18.540231;49.895291;2026-04-28
+images/5_degradace_materialu/775_69f07e5c976cf2a12d206492.jpg;775;2025129;69f07e5c976cf2a12d206492;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;66.4;18.540444;49.895303;2026-04-28
+images/5_degradace_materialu/773_69f07839976cf2a12d2063dd.jpg;773;2025129;69f07839976cf2a12d2063dd;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;253.5;18.539924;49.895289;2026-04-28
+images/5_degradace_materialu/778_69f07ff1976cf2a12d2064be.jpg;778;2025129;69f07ff1976cf2a12d2064be;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;1.2;18.539874;49.895074;2026-04-28
+images/5_degradace_materialu/776_69f07d92976cf2a12d20647e.jpg;776;2025129;69f07d92976cf2a12d20647e;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;75.5;18.540069;49.895187;2026-04-28
+images/5_degradace_materialu/777_69f07f4e976cf2a12d2064a6.jpg;777;2025129;69f07f4e976cf2a12d2064a6;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0.9;18.540324;49.895184;2026-04-28
+images/5_degradace_materialu/779_69f082d3976cf2a12d2064f5.jpg;779;2025129;69f082d3976cf2a12d2064f5;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;1.9;18.540234;49.895081;2026-04-28
+images/5_degradace_materialu/780_69f082b6976cf2a12d2064ef.jpg;780;2025129;69f082b6976cf2a12d2064ef;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;5.6;18.540167;49.895052;2026-04-28
+images/5_degradace_materialu/781_69f08189976cf2a12d2064d0.jpg;781;2025129;69f08189976cf2a12d2064d0;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;2;18.539497;49.894889;2026-04-28
+images/5_degradace_materialu/782_69f081ec976cf2a12d2064db.jpg;782;2025129;69f081ec976cf2a12d2064db;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;6.9;18.539776;49.89492;2026-04-28
+images/5_degradace_materialu/783_69f0823f976cf2a12d2064e0.jpg;783;2025129;69f0823f976cf2a12d2064e0;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;12.4;18.539871;49.894965;2026-04-28
+images/5_degradace_materialu/785_69f08286976cf2a12d2064ea.jpg;785;2025129;69f08286976cf2a12d2064ea;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;16.8;18.540046;49.895007;2026-04-28
+images/5_degradace_materialu/784_69f08258976cf2a12d2064e5.jpg;784;2025129;69f08258976cf2a12d2064e5;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;7;18.53995;49.894997;2026-04-28
+images/5_degradace_materialu/789_69f08653976cf2a12d206544.jpg;789;2025129;69f08653976cf2a12d206544;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;8.9;18.540423;49.894945;2026-04-28
+images/5_degradace_materialu/786_69f0836f976cf2a12d2064f9.jpg;786;2025129;69f0836f976cf2a12d2064f9;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;14.9;18.540131;49.894969;2026-04-28
+images/5_degradace_materialu/787_69f08395976cf2a12d206500.jpg;787;2025129;69f08395976cf2a12d206500;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;2.4;18.539997;49.894918;2026-04-28
+images/5_degradace_materialu/788_69f085ee976cf2a12d20653c.jpg;788;2025129;69f085ee976cf2a12d20653c;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;4.6;18.54029;49.894887;2026-04-28
+images/5_degradace_materialu/792_69f08421976cf2a12d206506.jpg;792;2025129;69f08421976cf2a12d206506;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;139.1;18.53934;49.894703;2026-04-28
+images/1_netesny_svar_spoj/791_69f0851d976cf2a12d20652c.jpg;791;2025129;69f0851d976cf2a12d20652c;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;12.6;18.540016;49.894769;2026-04-28
+images/1_netesny_svar_spoj/790_69f0869f976cf2a12d206549.jpg;790;2025129;69f0869f976cf2a12d206549;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;12.5;18.540523;49.894931;2026-04-28
+images/1_netesny_svar_spoj/793_69f084c3976cf2a12d20651c.jpg;793;2025129;69f084c3976cf2a12d20651c;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;16.8;18.539715;49.894678;2026-04-28
+images/1_netesny_svar_spoj/794_69f08488976cf2a12d20650d.jpg;794;2025129;69f08488976cf2a12d20650d;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;12.1;18.539513;49.894629;2026-04-28
+images/1_netesny_svar_spoj/797_69f08748976cf2a12d206563.jpg;797;2025129;69f08748976cf2a12d206563;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;11.5;18.539983;49.894617;2026-04-28
+images/1_netesny_svar_spoj/796_69f08904976cf2a12d20658a.jpg;796;2025129;69f08904976cf2a12d20658a;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;30;18.540311;49.894664;2026-04-28
+images/1_netesny_svar_spoj/795_69f086f5976cf2a12d206557.jpg;795;2025129;69f086f5976cf2a12d206557;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;1.4;18.540357;49.894736;2026-04-28
+images/1_netesny_svar_spoj/798_69f087e0976cf2a12d20656f.jpg;798;2025129;69f087e0976cf2a12d20656f;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;2.8;18.539763;49.89455;2026-04-28
+images/5_degradace_materialu/799_69f08836976cf2a12d20657f.jpg;799;2025129;69f08836976cf2a12d20657f;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;15;18.539655;49.894565;2026-04-28
+images/1_netesny_svar_spoj/802_69f08b3c976cf2a12d2065c1.jpg;802;2025129;69f08b3c976cf2a12d2065c1;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;38.1;18.539816;49.894341;2026-04-28
+images/1_netesny_svar_spoj/801_69f08aa2976cf2a12d2065b2.jpg;801;2025129;69f08aa2976cf2a12d2065b2;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;22.7;18.5398;49.894372;2026-04-28
+images/1_netesny_svar_spoj/804_69f0899b976cf2a12d206598.jpg;804;2025129;69f0899b976cf2a12d206598;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;37.1;18.540114;49.894474;2026-04-28
+images/1_netesny_svar_spoj/805_69f08bd1976cf2a12d2065cf.jpg;805;2025129;69f08bd1976cf2a12d2065cf;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;28.1;18.540055;49.894293;2026-04-28
+images/1_netesny_svar_spoj/806_69f08f27976cf2a12d206640.jpg;806;2025129;69f08f27976cf2a12d206640;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;8.3;18.54012;49.894163;2026-04-28
+images/1_netesny_svar_spoj/807_69f08c20976cf2a12d2065dc.jpg;807;2025129;69f08c20976cf2a12d2065dc;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;52.7;18.540223;49.894327;2026-04-28
+images/1_netesny_svar_spoj/808_69f08e93976cf2a12d206632.jpg;808;2025129;69f08e93976cf2a12d206632;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;19.9;18.540344;49.894278;2026-04-28
+images/1_netesny_svar_spoj/809_69f08c7a976cf2a12d2065ea.jpg;809;2025129;69f08c7a976cf2a12d2065ea;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;25.4;18.540456;49.894392;2026-04-28
+images/1_netesny_svar_spoj/810_69f08d59976cf2a12d206609.jpg;810;2025129;69f08d59976cf2a12d206609;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;36.9;18.540534;49.894342;2026-04-28
+images/1_netesny_svar_spoj/814_69f0962f976cf2a12d20666f.jpg;814;2025129;69f0962f976cf2a12d20666f;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;1.5;18.540787;49.894432;2026-04-28
+images/1_netesny_svar_spoj/811_69f08e16976cf2a12d206625.jpg;811;2025129;69f08e16976cf2a12d206625;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;13.4;18.540496;49.894258;2026-04-28
+images/2_mechanicka_porucha_poskozeni/815_69f0968b976cf2a12d206672.jpg;815;2025129;69f0968b976cf2a12d206672;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;4.3;18.540841;49.894375;2026-04-28
+images/1_netesny_svar_spoj/812_69f08db2976cf2a12d206617.jpg;812;2025129;69f08db2976cf2a12d206617;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;10.5;18.5406;49.894278;2026-04-28
+images/1_netesny_svar_spoj/817_69f0958f976cf2a12d206669.jpg;817;2025129;69f0958f976cf2a12d206669;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.2;18.54088;49.894416;2026-04-28
+images/1_netesny_svar_spoj/821_69f09423976cf2a12d20664e.jpg;821;2025129;69f09423976cf2a12d20664e;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.7;18.541135;49.894518;2026-04-28
+images/1_netesny_svar_spoj/818_69f094c9976cf2a12d20665f.jpg;818;2025129;69f094c9976cf2a12d20665f;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;13.4;18.54095;49.894502;2026-04-28
+images/1_netesny_svar_spoj/822_69f0943d976cf2a12d206652.jpg;822;2025129;69f0943d976cf2a12d206652;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;3.4;18.541131;49.894495;2026-04-28
+images/1_netesny_svar_spoj/813_69f08ce7976cf2a12d2065f9.jpg;813;2025129;69f08ce7976cf2a12d2065f9;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;5;18.540613;49.894449;2026-04-28
+images/5_degradace_materialu/831_69e772a62a9bac867fcced22.jpg;831;2023003;69e772a62a9bac867fcced22;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;15.5;14.505037;50.151785;2026-04-21
+images/5_degradace_materialu/830_69e75d792a9bac867fccebf5.jpg;830;2023003;69e75d792a9bac867fccebf5;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;3.8;14.505003;50.151757;2026-04-21
+images/5_degradace_materialu/832_69e762572a9bac867fcced08.jpg;832;2023003;69e762572a9bac867fcced08;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;6.1;14.505126;50.151781;2026-04-21
+images/5_degradace_materialu/876_69e76e7d2a9bac867fcced16.jpg;876;2023003;69e76e7d2a9bac867fcced16;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;5.6;14.505726;50.151086;2026-04-21
+images/5_degradace_materialu/1003_69e8a14009c7d3d7cd34b7fa.jpg;1003;2026059;69e8a14009c7d3d7cd34b7fa;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;0;15.038056;50.783354;2026-04-22
+images/5_degradace_materialu/1004_69e8a29509c7d3d7cd34b808.jpg;1004;2026059;69e8a29509c7d3d7cd34b808;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;0;15.038056;50.783354;2026-04-22
+images/5_degradace_materialu/1002_69e89efd09c7d3d7cd34b7e8.jpg;1002;2026059;69e89efd09c7d3d7cd34b7e8;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;0;15.038136;50.783296;2026-04-22
+images/5_degradace_materialu/1005_69e8a3ae09c7d3d7cd34b814.jpg;1005;2026059;69e8a3ae09c7d3d7cd34b814;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;0;15.038029;50.783352;2026-04-22
+images/5_degradace_materialu/1008_69e8a85909c7d3d7cd34b840.jpg;1008;2026059;69e8a85909c7d3d7cd34b840;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;0;15.037917;50.783373;2026-04-22
+images/5_degradace_materialu/1009_69e8a97009c7d3d7cd34b84b.jpg;1009;2026059;69e8a97009c7d3d7cd34b84b;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;0;15.037903;50.783361;2026-04-22
+images/5_degradace_materialu/1010_69e8aa7809c7d3d7cd34b858.jpg;1010;2026059;69e8aa7809c7d3d7cd34b858;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;0;15.03792;50.783377;2026-04-22
+images/5_degradace_materialu/1011_69e8aa7909c7d3d7cd34b860.jpg;1011;2026059;69e8aa7909c7d3d7cd34b860;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;0;15.03792;50.783377;2026-04-22
+images/5_degradace_materialu/1013_69f062b6976cf2a12d206350.jpg;1013;2025129;69f062b6976cf2a12d206350;5;Degradace materiálu;1;Místo k pozorování;1;Opravit;0;18.538322;49.895301;2026-04-28
+images/2_mechanicka_porucha_poskozeni/1014_69f06562976cf2a12d20635b.jpg;1014;2025129;69f06562976cf2a12d20635b;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0;18.537896;49.895156;2026-04-28
+images/5_degradace_materialu/1012_69e8ad8f09c7d3d7cd34b878.jpg;1012;2026059;69e8ad8f09c7d3d7cd34b878;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;3;Opraveno;0;15.037936;50.78339;2026-04-22
+images/1_netesny_svar_spoj/1015_69f06683976cf2a12d206360.jpg;1015;2025129;69f06683976cf2a12d206360;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;18.537834;49.895083;2026-04-28
+images/1_netesny_svar_spoj/1016_69f0688b976cf2a12d206369.jpg;1016;2025129;69f0688b976cf2a12d206369;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;18.537472;49.895063;2026-04-28
+images/1_netesny_svar_spoj/1017_69f06bd9976cf2a12d20637c.jpg;1017;2025129;69f06bd9976cf2a12d20637c;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;18.537986;49.89493;2026-04-28
+images/5_degradace_materialu/1019_69f0764a976cf2a12d2063a0.jpg;1019;2025129;69f0764a976cf2a12d2063a0;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.540529;49.895417;2026-04-28
+images/5_degradace_materialu/1021_69f07696976cf2a12d2063ab.jpg;1021;2025129;69f07696976cf2a12d2063ab;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.54041;49.89542;2026-04-28
+images/5_degradace_materialu/1020_69f07669976cf2a12d2063a4.jpg;1020;2025129;69f07669976cf2a12d2063a4;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.540474;49.895414;2026-04-28
+images/1_netesny_svar_spoj/1018_69f0761c976cf2a12d206395.jpg;1018;2025129;69f0761c976cf2a12d206395;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;18.540492;49.895394;2026-04-28
+images/5_degradace_materialu/1023_69f07776976cf2a12d2063b9.jpg;1023;2025129;69f07776976cf2a12d2063b9;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.540197;49.895372;2026-04-28
+images/5_degradace_materialu/1022_69f076c3976cf2a12d2063b0.jpg;1022;2025129;69f076c3976cf2a12d2063b0;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.540387;49.89544;2026-04-28
+images/5_degradace_materialu/1025_69f077b7976cf2a12d2063c7.jpg;1025;2025129;69f077b7976cf2a12d2063c7;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.540154;49.895318;2026-04-28
+images/5_degradace_materialu/1027_69f077f0976cf2a12d2063d6.jpg;1027;2025129;69f077f0976cf2a12d2063d6;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.540018;49.895314;2026-04-28
+images/5_degradace_materialu/1024_69f07799976cf2a12d2063be.jpg;1024;2025129;69f07799976cf2a12d2063be;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.540171;49.895363;2026-04-28
+images/5_degradace_materialu/1026_69f077d5976cf2a12d2063cd.jpg;1026;2025129;69f077d5976cf2a12d2063cd;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.540048;49.895326;2026-04-28
+images/5_degradace_materialu/1028_69f07866976cf2a12d2063e7.jpg;1028;2025129;69f07866976cf2a12d2063e7;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.5398;49.895252;2026-04-28
+images/5_degradace_materialu/1029_69f0788b976cf2a12d2063f1.jpg;1029;2025129;69f0788b976cf2a12d2063f1;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.53962;49.895167;2026-04-28
+images/5_degradace_materialu/1031_69f078ce976cf2a12d206402.jpg;1031;2025129;69f078ce976cf2a12d206402;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.539382;49.895089;2026-04-28
+images/5_degradace_materialu/1030_69f078ad976cf2a12d2063f7.jpg;1030;2025129;69f078ad976cf2a12d2063f7;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.539442;49.895145;2026-04-28
+images/5_degradace_materialu/1033_69f0792b976cf2a12d20641c.jpg;1033;2025129;69f0792b976cf2a12d20641c;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.539151;49.895045;2026-04-28
+images/5_degradace_materialu/1032_69f07912976cf2a12d206413.jpg;1032;2025129;69f07912976cf2a12d206413;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.539252;49.895061;2026-04-28
+images/5_degradace_materialu/1035_69f07ac5976cf2a12d20642c.jpg;1035;2025129;69f07ac5976cf2a12d20642c;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.539121;49.894975;2026-04-28
+images/5_degradace_materialu/1034_69f07948976cf2a12d206423.jpg;1034;2025129;69f07948976cf2a12d206423;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.539137;49.895012;2026-04-28
+images/5_degradace_materialu/1037_69f07b30976cf2a12d20643e.jpg;1037;2025129;69f07b30976cf2a12d20643e;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.539336;49.894967;2026-04-28
+images/5_degradace_materialu/1036_69f07aeb976cf2a12d206433.jpg;1036;2025129;69f07aeb976cf2a12d206433;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.53923;49.894936;2026-04-28
+images/5_degradace_materialu/1039_69f07c18976cf2a12d206453.jpg;1039;2025129;69f07c18976cf2a12d206453;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.539547;49.895036;2026-04-28
+images/5_degradace_materialu/1038_69f07c00976cf2a12d206449.jpg;1038;2025129;69f07c00976cf2a12d206449;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.539562;49.895034;2026-04-28
+images/5_degradace_materialu/1041_69f07c95976cf2a12d206461.jpg;1041;2025129;69f07c95976cf2a12d206461;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.539604;49.895091;2026-04-28
+images/5_degradace_materialu/1040_69f07c66976cf2a12d20645a.jpg;1040;2025129;69f07c66976cf2a12d20645a;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.539576;49.895056;2026-04-28
+images/5_degradace_materialu/1043_69f07d21976cf2a12d206479.jpg;1043;2025129;69f07d21976cf2a12d206479;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.539697;49.89513;2026-04-28
+images/5_degradace_materialu/1045_69f07e91976cf2a12d206496.jpg;1045;2025129;69f07e91976cf2a12d206496;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.540488;49.895366;2026-04-28
+images/5_degradace_materialu/1044_69f07e1e976cf2a12d20648c.jpg;1044;2025129;69f07e1e976cf2a12d20648c;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.540356;49.895297;2026-04-28
+images/5_degradace_materialu/1046_69f07ec4976cf2a12d20649a.jpg;1046;2025129;69f07ec4976cf2a12d20649a;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.540592;49.89533;2026-04-28
+images/5_degradace_materialu/1042_69f07cc1976cf2a12d206467.jpg;1042;2025129;69f07cc1976cf2a12d206467;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.53969;49.895073;2026-04-28
+images/5_degradace_materialu/1047_69f07ef9976cf2a12d20649f.jpg;1047;2025129;69f07ef9976cf2a12d20649f;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.54052;49.895266;2026-04-28
+images/5_degradace_materialu/1049_69f07f8e976cf2a12d2064b5.jpg;1049;2025129;69f07f8e976cf2a12d2064b5;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.540264;49.895171;2026-04-28
+images/5_degradace_materialu/1048_69f07f78976cf2a12d2064ae.jpg;1048;2025129;69f07f78976cf2a12d2064ae;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.540258;49.895189;2026-04-28
+images/5_degradace_materialu/1050_69f0804d976cf2a12d2064c3.jpg;1050;2025129;69f0804d976cf2a12d2064c3;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.539549;49.894967;2026-04-28
+images/5_degradace_materialu/1051_69f08096976cf2a12d2064ca.jpg;1051;2025129;69f08096976cf2a12d2064ca;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.539456;49.894933;2026-04-28
+images/5_degradace_materialu/1052_69f081af976cf2a12d2064d5.jpg;1052;2025129;69f081af976cf2a12d2064d5;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.539554;49.894923;2026-04-28
+images/1_netesny_svar_spoj/1055_69f094e3976cf2a12d206664.jpg;1055;2025129;69f094e3976cf2a12d206664;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;18.540958;49.894491;2026-04-28
+images/1_netesny_svar_spoj/1088_6a1d24c45c227a44b571b4df.jpg;1088;2025157;6a1d24c45c227a44b571b4df;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.832435;49.213759;2026-05-28
+images/1_netesny_svar_spoj/1089_6a1d24ce5c227a44b571b4e1.jpg;1089;2025157;6a1d24ce5c227a44b571b4e1;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.832423;49.213741;2026-05-28
+images/1_netesny_svar_spoj/1054_69f0946c976cf2a12d206658.jpg;1054;2025129;69f0946c976cf2a12d206658;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;18.541119;49.894482;2026-04-28
+images/2_mechanicka_porucha_poskozeni/1090_6a1d326e5c227a44b571b51b.jpg;1090;2025157;6a1d326e5c227a44b571b51b;2;Mechanická porucha/poškození;2;Mechanická porucha;3;Opraveno;0;18.832427;49.213779;2026-05-28
+images/1_netesny_svar_spoj/1091_6a1d252b5c227a44b571b4e7.jpg;1091;2025157;6a1d252b5c227a44b571b4e7;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.832232;49.213781;2026-05-28
+images/1_netesny_svar_spoj/1092_6a1d311c5c227a44b571b4f0.jpg;1092;2025157;6a1d311c5c227a44b571b4f0;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.832069;49.21338;2026-05-28
+images/2_mechanicka_porucha_poskozeni/1093_6a1d26755c227a44b571b4ed.jpg;1093;2025157;6a1d26755c227a44b571b4ed;2;Mechanická porucha/poškození;2;Mechanická porucha;3;Opraveno;0;18.833136;49.212964;2026-05-28
+images/1_netesny_svar_spoj/1094_6a1d316e5c227a44b571b4fb.jpg;1094;2025157;6a1d316e5c227a44b571b4fb;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.833418;49.213314;2026-05-28
+images/5_degradace_materialu/1053_69f08a4d976cf2a12d2065a6.jpg;1053;2025129;69f08a4d976cf2a12d2065a6;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.539914;49.894457;2026-04-28
+images/1_netesny_svar_spoj/1095_6a1d31a05c227a44b571b501.jpg;1095;2025157;6a1d31a05c227a44b571b501;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.83322;49.213523;2026-05-28
+images/1_netesny_svar_spoj/1096_6a1d31a85c227a44b571b503.jpg;1096;2025157;6a1d31a85c227a44b571b503;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.833174;49.213528;2026-05-28
+images/2_mechanicka_porucha_poskozeni/1099_6a1d31f05c227a44b571b509.jpg;1099;2025157;6a1d31f05c227a44b571b509;2;Mechanická porucha/poškození;2;Mechanická porucha;3;Opraveno;0;18.833839;49.214323;2026-05-28
+images/1_netesny_svar_spoj/1097_6a1d324c5c227a44b571b514.jpg;1097;2025157;6a1d324c5c227a44b571b514;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.832204;49.214781;2026-08-17
+images/1_netesny_svar_spoj/1098_6a1d32535c227a44b571b517.jpg;1098;2025157;6a1d32535c227a44b571b517;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.83221;49.214779;2026-05-28
+images/1_netesny_svar_spoj/1101_6a1d602a5c227a44b571b5c4.jpg;1101;2025156;6a1d602a5c227a44b571b5c4;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.834241;49.212696;2026-05-28
+images/2_mechanicka_porucha_poskozeni/1100_6a1d314b5c227a44b571b4f7.jpg;1100;2025157;6a1d314b5c227a44b571b4f7;2;Mechanická porucha/poškození;2;Mechanická porucha;3;Opraveno;0;18.832086;49.213427;2026-05-28
+images/1_netesny_svar_spoj/1102_6a1d60345c227a44b571b5c6.jpg;1102;2025156;6a1d60345c227a44b571b5c6;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.834246;49.21271;2026-05-28
+images/1_netesny_svar_spoj/1103_6a1d603c5c227a44b571b5c8.jpg;1103;2025156;6a1d603c5c227a44b571b5c8;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.834286;49.212711;2026-05-28
+images/1_netesny_svar_spoj/1104_6a212d928dc3a20cd878aece.jpg;1104;2025156;6a212d928dc3a20cd878aece;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.834192;49.212782;2026-05-28
+images/1_netesny_svar_spoj/1105_6a212d888dc3a20cd878aecb.jpg;1105;2025156;6a212d888dc3a20cd878aecb;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.834296;49.212778;2026-05-28
+images/1_netesny_svar_spoj/1107_6a212de28dc3a20cd878aed5.jpg;1107;2025156;6a212de28dc3a20cd878aed5;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.834444;49.212698;2026-05-28
+images/1_netesny_svar_spoj/1106_6a1d60635c227a44b571b5d0.jpg;1106;2025156;6a1d60635c227a44b571b5d0;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.834218;49.212822;2026-05-28
+images/1_netesny_svar_spoj/1110_6a1d5db35c227a44b571b5b7.jpg;1110;2025156;6a1d5db35c227a44b571b5b7;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.834651;49.212578;2026-05-28
+images/1_netesny_svar_spoj/1108_6a212ded8dc3a20cd878aed7.jpg;1108;2025156;6a212ded8dc3a20cd878aed7;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.834487;49.21273;2026-05-28
+images/1_netesny_svar_spoj/1109_6a212e1e8dc3a20cd878aede.jpg;1109;2025156;6a212e1e8dc3a20cd878aede;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.834683;49.212682;2026-05-28
+images/1_netesny_svar_spoj/1111_6a212e0a8dc3a20cd878aedc.jpg;1111;2025156;6a212e0a8dc3a20cd878aedc;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.834641;49.212573;2026-05-28
+images/1_netesny_svar_spoj/1112_6a212dfc8dc3a20cd878aeda.jpg;1112;2025156;6a212dfc8dc3a20cd878aeda;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.834621;49.212544;2026-05-28
+images/1_netesny_svar_spoj/1113_6a212e418dc3a20cd878aee7.jpg;1113;2025156;6a212e418dc3a20cd878aee7;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.834779;49.212545;2026-05-28
+images/1_netesny_svar_spoj/1114_6a212e378dc3a20cd878aee4.jpg;1114;2025156;6a212e378dc3a20cd878aee4;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.834784;49.212552;2026-05-28
+images/1_netesny_svar_spoj/1115_6a212e2b8dc3a20cd878aee1.jpg;1115;2025156;6a212e2b8dc3a20cd878aee1;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.834803;49.212596;2026-05-28
+images/1_netesny_svar_spoj/1116_6a1d5d4c5c227a44b571b5a6.jpg;1116;2025156;6a1d5d4c5c227a44b571b5a6;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.835185;49.212535;2026-05-28
+images/1_netesny_svar_spoj/1117_6a1d5d2f5c227a44b571b5a4.jpg;1117;2025156;6a1d5d2f5c227a44b571b5a4;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.83534;49.212481;2026-05-28
+images/1_netesny_svar_spoj/1118_6a1d5d255c227a44b571b5a2.jpg;1118;2025156;6a1d5d255c227a44b571b5a2;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.835407;49.212488;2026-05-28
+images/1_netesny_svar_spoj/1119_6a1d5d1a5c227a44b571b5a0.jpg;1119;2025156;6a1d5d1a5c227a44b571b5a0;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.835439;49.212483;2026-05-28
+images/1_netesny_svar_spoj/1120_6a1d5baf5c227a44b571b59d.jpg;1120;2025156;6a1d5baf5c227a44b571b59d;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.835594;49.212363;2026-05-28
+images/1_netesny_svar_spoj/1121_6a1d5ba65c227a44b571b59b.jpg;1121;2025156;6a1d5ba65c227a44b571b59b;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.835634;49.212353;2026-05-28
+images/1_netesny_svar_spoj/1122_6a212f1c8dc3a20cd878aeee.jpg;1122;2025156;6a212f1c8dc3a20cd878aeee;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.835689;49.21234;2026-05-28
+images/1_netesny_svar_spoj/1123_6a212f268dc3a20cd878aef0.jpg;1123;2025156;6a212f268dc3a20cd878aef0;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.835694;49.212346;2026-05-28
+images/1_netesny_svar_spoj/1124_6a1d5a9b5c227a44b571b58e.jpg;1124;2025156;6a1d5a9b5c227a44b571b58e;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.835769;49.212563;2026-05-28
+images/1_netesny_svar_spoj/1126_6a212ca68dc3a20cd878aeac.jpg;1126;2025156;6a212ca68dc3a20cd878aeac;1;Netěsný svár/spoj;2;Mechanická porucha;2;Pozorovat;0;18.835809;49.212727;2026-05-28
+images/1_netesny_svar_spoj/1125_6a212c9d8dc3a20cd878aeaa.jpg;1125;2025156;6a212c9d8dc3a20cd878aeaa;1;Netěsný svár/spoj;2;Mechanická porucha;2;Pozorovat;0;18.835845;49.212718;2026-05-28
+images/1_netesny_svar_spoj/1127_6a212cc58dc3a20cd878aeb0.jpg;1127;2025156;6a212cc58dc3a20cd878aeb0;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.835594;49.212857;2026-05-28
+images/1_netesny_svar_spoj/1128_6a1d61bc5c227a44b571b5e1.jpg;1128;2025156;6a1d61bc5c227a44b571b5e1;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.834916;49.213009;2026-05-28
+images/1_netesny_svar_spoj/1130_6a1d609a5c227a44b571b5d6.jpg;1130;2025156;6a1d609a5c227a44b571b5d6;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.834445;49.21312;2026-05-28
+images/1_netesny_svar_spoj/1129_6a212d6d8dc3a20cd878aec9.jpg;1129;2025156;6a212d6d8dc3a20cd878aec9;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.834351;49.213037;2026-05-28
+images/1_netesny_svar_spoj/1131_6a212d498dc3a20cd878aec4.jpg;1131;2025156;6a212d498dc3a20cd878aec4;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.834439;49.213179;2026-05-28
+images/1_netesny_svar_spoj/1132_6a212d3d8dc3a20cd878aec1.jpg;1132;2025156;6a212d3d8dc3a20cd878aec1;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.834509;49.213181;2026-05-28
+images/1_netesny_svar_spoj/1134_6a212cee8dc3a20cd878aeb7.jpg;1134;2025156;6a212cee8dc3a20cd878aeb7;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.835336;49.213114;2026-05-28
+images/1_netesny_svar_spoj/1133_6a212d2d8dc3a20cd878aebe.jpg;1133;2025156;6a212d2d8dc3a20cd878aebe;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.834768;49.213156;2026-05-28
+images/1_netesny_svar_spoj/1135_6a212c868dc3a20cd878aea7.jpg;1135;2025156;6a212c868dc3a20cd878aea7;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.836127;49.213243;2026-05-28
+images/1_netesny_svar_spoj/1136_6a212c1d8dc3a20cd878ae98.jpg;1136;2025156;6a212c1d8dc3a20cd878ae98;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.834811;49.213515;2026-05-28
+images/1_netesny_svar_spoj/1138_6a212c118dc3a20cd878ae96.jpg;1138;2025156;6a212c118dc3a20cd878ae96;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.834643;49.213561;2026-05-28
+images/1_netesny_svar_spoj/1137_6a212bf48dc3a20cd878ae90.jpg;1137;2025156;6a212bf48dc3a20cd878ae90;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.834749;49.21359;2026-05-28
+images/1_netesny_svar_spoj/1140_6a212be88dc3a20cd878ae8e.jpg;1140;2025156;6a212be88dc3a20cd878ae8e;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.834779;49.213633;2026-05-28
+images/1_netesny_svar_spoj/1139_6a212c058dc3a20cd878ae93.jpg;1139;2025156;6a212c058dc3a20cd878ae93;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.834698;49.213602;2026-05-28
+images/1_netesny_svar_spoj/1141_6a212bd08dc3a20cd878ae8c.jpg;1141;2025156;6a212bd08dc3a20cd878ae8c;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.835201;49.21379;2026-05-28
+images/1_netesny_svar_spoj/1144_6a212b958dc3a20cd878ae84.jpg;1144;2025156;6a212b958dc3a20cd878ae84;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.8351;49.214014;2026-05-28
+images/1_netesny_svar_spoj/1142_6a212bb38dc3a20cd878ae89.jpg;1142;2025156;6a212bb38dc3a20cd878ae89;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.834868;49.213935;2026-05-28
+images/1_netesny_svar_spoj/1145_6a212b898dc3a20cd878ae82.jpg;1145;2025156;6a212b898dc3a20cd878ae82;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.835371;49.214026;2026-05-28
+images/1_netesny_svar_spoj/1143_6a212ba88dc3a20cd878ae86.jpg;1143;2025156;6a212ba88dc3a20cd878ae86;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.834981;49.21399;2026-05-28
+images/1_netesny_svar_spoj/1146_6a212b7d8dc3a20cd878ae80.jpg;1146;2025156;6a212b7d8dc3a20cd878ae80;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.83535;49.214009;2026-05-28
+images/1_netesny_svar_spoj/1147_6a212b6e8dc3a20cd878ae7e.jpg;1147;2025156;6a212b6e8dc3a20cd878ae7e;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.835399;49.213937;2026-05-28
+images/1_netesny_svar_spoj/1148_6a212b638dc3a20cd878ae7b.jpg;1148;2025156;6a212b638dc3a20cd878ae7b;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.835357;49.213896;2026-05-28
+images/1_netesny_svar_spoj/1149_6a212b578dc3a20cd878ae78.jpg;1149;2025156;6a212b578dc3a20cd878ae78;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.835557;49.213846;2026-05-28
+images/1_netesny_svar_spoj/1150_6a212b3c8dc3a20cd878ae74.jpg;1150;2025156;6a212b3c8dc3a20cd878ae74;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.835938;49.213799;2026-05-28
+images/1_netesny_svar_spoj/1151_6a212b2f8dc3a20cd878ae71.jpg;1151;2025156;6a212b2f8dc3a20cd878ae71;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.835968;49.213745;2026-05-28
+images/1_netesny_svar_spoj/1153_6a212b148dc3a20cd878ae6c.jpg;1153;2025156;6a212b148dc3a20cd878ae6c;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.836258;49.213616;2026-05-28
+images/1_netesny_svar_spoj/1154_6a212afa8dc3a20cd878ae66.jpg;1154;2025156;6a212afa8dc3a20cd878ae66;1;Netěsný svár/spoj;2;Mechanická porucha;2;Pozorovat;0;18.8366;49.214051;2026-07-29
+images/1_netesny_svar_spoj/1155_6a212aed8dc3a20cd878ae63.jpg;1155;2025156;6a212aed8dc3a20cd878ae63;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.836552;49.2141;2026-05-28
+images/1_netesny_svar_spoj/1152_6a212b098dc3a20cd878ae69.jpg;1152;2025156;6a212b098dc3a20cd878ae69;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.836192;49.213691;2026-05-28
+images/1_netesny_svar_spoj/1156_6a212ae08dc3a20cd878ae61.jpg;1156;2025156;6a212ae08dc3a20cd878ae61;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.836273;49.214076;2026-05-28
+images/1_netesny_svar_spoj/1157_6a212ad48dc3a20cd878ae5f.jpg;1157;2025156;6a212ad48dc3a20cd878ae5f;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.836086;49.214148;2026-05-28
+images/1_netesny_svar_spoj/1158_6a212ac98dc3a20cd878ae5d.jpg;1158;2025156;6a212ac98dc3a20cd878ae5d;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.836012;49.214144;2026-05-28
+images/1_netesny_svar_spoj/1159_6a212a9a8dc3a20cd878ae5b.jpg;1159;2025156;6a212a9a8dc3a20cd878ae5b;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.835294;49.214467;2026-05-28
+images/1_netesny_svar_spoj/1160_6a212a6a8dc3a20cd878ae57.jpg;1160;2025156;6a212a6a8dc3a20cd878ae57;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.835425;49.214448;2026-05-28
+images/1_netesny_svar_spoj/1162_6a2129dd8dc3a20cd878ae4d.jpg;1162;2025156;6a2129dd8dc3a20cd878ae4d;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.836536;49.214268;2026-05-28
+images/1_netesny_svar_spoj/1163_6a1d4b8a5c227a44b571b571.jpg;1163;2025156;6a1d4b8a5c227a44b571b571;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.836658;49.214205;2026-05-28
+images/1_netesny_svar_spoj/1165_6a212a4a8dc3a20cd878ae53.jpg;1165;2025156;6a212a4a8dc3a20cd878ae53;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.835811;49.21455;2026-07-29
+images/1_netesny_svar_spoj/1166_6a2129bd8dc3a20cd878ae4a.jpg;1166;2025156;6a2129bd8dc3a20cd878ae4a;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;18.836833;49.214452;2026-09-11
+images/1_netesny_svar_spoj/1167_6a2129a38dc3a20cd878ae47.jpg;1167;2025156;6a2129a38dc3a20cd878ae47;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.836639;49.214502;2026-05-28
+images/1_netesny_svar_spoj/1168_6a21299a8dc3a20cd878ae44.jpg;1168;2025156;6a21299a8dc3a20cd878ae44;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.836628;49.214499;2026-05-28
+images/1_netesny_svar_spoj/1169_6a21298b8dc3a20cd878ae41.jpg;1169;2025156;6a21298b8dc3a20cd878ae41;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.836546;49.214515;2026-05-28
+images/1_netesny_svar_spoj/1170_6a2129798dc3a20cd878ae3e.jpg;1170;2025156;6a2129798dc3a20cd878ae3e;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.836441;49.214547;2026-05-28
+images/1_netesny_svar_spoj/1161_6a69f64ff51b70b63f46f9d1.jpg;1161;2025156;6a69f64ff51b70b63f46f9d1;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;18.835591;49.214413;2026-09-11
+images/1_netesny_svar_spoj/1172_6a21294f8dc3a20cd878ae39.jpg;1172;2025156;6a21294f8dc3a20cd878ae39;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.836248;49.214599;2026-05-28
+images/1_netesny_svar_spoj/1171_6a21296c8dc3a20cd878ae3c.jpg;1171;2025156;6a21296c8dc3a20cd878ae3c;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.836435;49.214549;2026-05-28
+images/1_netesny_svar_spoj/1173_6a2128c98dc3a20cd878ae35.jpg;1173;2025156;6a2128c98dc3a20cd878ae35;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.836278;49.214671;2026-05-28
+images/1_netesny_svar_spoj/1174_6a2128ac8dc3a20cd878ae33.jpg;1174;2025156;6a2128ac8dc3a20cd878ae33;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.835963;49.214715;2026-05-28
+images/1_netesny_svar_spoj/1175_6a21289e8dc3a20cd878ae30.jpg;1175;2025156;6a21289e8dc3a20cd878ae30;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.835849;49.214698;2026-05-28
+images/1_netesny_svar_spoj/1176_6a2128888dc3a20cd878ae2e.jpg;1176;2025156;6a2128888dc3a20cd878ae2e;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.835748;49.214728;2026-05-28
+images/1_netesny_svar_spoj/1164_6a69f7f6f51b70b63f46fa19.jpg;1164;2025156;6a69f7f6f51b70b63f46fa19;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;18.836055;49.214469;2026-09-11
+images/1_netesny_svar_spoj/1177_6a2128768dc3a20cd878ae2b.jpg;1177;2025156;6a2128768dc3a20cd878ae2b;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.835651;49.214748;2026-07-29
+images/1_netesny_svar_spoj/1179_6a2128438dc3a20cd878ae27.jpg;1179;2025156;6a2128438dc3a20cd878ae27;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.835384;49.21484;2026-05-28
+images/1_netesny_svar_spoj/1178_6a1d4a085c227a44b571b549.jpg;1178;2025156;6a1d4a085c227a44b571b549;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.835483;49.214791;2026-07-29
+images/1_netesny_svar_spoj/1180_6a2128598dc3a20cd878ae29.jpg;1180;2025156;6a2128598dc3a20cd878ae29;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.835446;49.214849;2026-05-28
+images/1_netesny_svar_spoj/1181_6a1d48eb5c227a44b571b52c.jpg;1181;2025156;6a1d48eb5c227a44b571b52c;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.836737;49.214881;2026-05-28
+images/1_netesny_svar_spoj/1183_6a1d48da5c227a44b571b526.jpg;1183;2025156;6a1d48da5c227a44b571b526;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.836812;49.214895;2026-05-28
+images/1_netesny_svar_spoj/1184_6a1d48f25c227a44b571b52e.jpg;1184;2025156;6a1d48f25c227a44b571b52e;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.836752;49.214911;2026-05-28
+images/1_netesny_svar_spoj/1182_6a1d48e25c227a44b571b529.jpg;1182;2025156;6a1d48e25c227a44b571b529;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.836808;49.214892;2026-05-28
+images/1_netesny_svar_spoj/1185_6a1d49755c227a44b571b534.jpg;1185;2025156;6a1d49755c227a44b571b534;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.836515;49.21495;2026-05-28
+images/1_netesny_svar_spoj/1186_6a2127648dc3a20cd878ae19.jpg;1186;2025156;6a2127648dc3a20cd878ae19;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.836477;49.214998;2026-07-29
+images/1_netesny_svar_spoj/1188_6a2127c88dc3a20cd878ae1c.jpg;1188;2025156;6a2127c88dc3a20cd878ae1c;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.836046;49.215078;2026-05-28
+images/1_netesny_svar_spoj/1187_6a1d49985c227a44b571b538.jpg;1187;2025156;6a1d49985c227a44b571b538;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.836081;49.215097;2026-05-28
+images/1_netesny_svar_spoj/1190_6a21282c8dc3a20cd878ae25.jpg;1190;2025156;6a21282c8dc3a20cd878ae25;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.835844;49.215152;2026-05-28
+images/1_netesny_svar_spoj/1189_6a2127e78dc3a20cd878ae20.jpg;1189;2025156;6a2127e78dc3a20cd878ae20;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.835974;49.215096;2026-05-28
+images/1_netesny_svar_spoj/1195_6a3a4000cffedd0e659139d4.jpg;1195;2026069;6a3a4000cffedd0e659139d4;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;1.2;12.943151;50.294944;2026-06-23
+images/1_netesny_svar_spoj/1196_6a3a3e2fcffedd0e659139cf.jpg;1196;2026069;6a3a3e2fcffedd0e659139cf;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;1.4;12.942189;50.294631;2026-06-23
+images/2_mechanicka_porucha_poskozeni/1198_6a3a4576cffedd0e659139f0.jpg;1198;2026069;6a3a4576cffedd0e659139f0;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0.3;12.943235;50.294481;2026-06-23
+images/1_netesny_svar_spoj/1197_6a3a449dcffedd0e659139e4.jpg;1197;2026069;6a3a449dcffedd0e659139e4;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.5;12.943221;50.294522;2026-06-23
+images/2_mechanicka_porucha_poskozeni/1199_6a3a477acffedd0e659139f5.jpg;1199;2026069;6a3a477acffedd0e659139f5;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0.2;12.943246;50.294361;2026-06-23
+images/1_netesny_svar_spoj/1201_6a3a4a7ecffedd0e65913a08.jpg;1201;2026069;6a3a4a7ecffedd0e65913a08;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;1.5;12.943603;50.294248;2026-06-23
+images/1_netesny_svar_spoj/1200_6a3a492bcffedd0e659139f9.jpg;1200;2026069;6a3a492bcffedd0e659139f9;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;1.5;12.943271;50.294229;2026-06-23
+images/1_netesny_svar_spoj/1202_6a3a52afcffedd0e65913a44.jpg;1202;2026069;6a3a52afcffedd0e65913a44;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;1.4;12.943368;50.293728;2026-06-23
+images/1_netesny_svar_spoj/1205_6a3a4fa3cffedd0e65913a2a.jpg;1205;2026069;6a3a4fa3cffedd0e65913a2a;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.4;12.942987;50.293957;2026-06-23
+images/1_netesny_svar_spoj/1204_6a3a5046cffedd0e65913a30.jpg;1204;2026069;6a3a5046cffedd0e65913a30;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.4;12.943;50.293891;2026-06-23
+images/1_netesny_svar_spoj/1206_6a3a4f40cffedd0e65913a25.jpg;1206;2026069;6a3a4f40cffedd0e65913a25;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;1.3;12.94296;50.293985;2026-06-23
+images/2_mechanicka_porucha_poskozeni/1208_6a3a4e1fcffedd0e65913a1f.jpg;1208;2026069;6a3a4e1fcffedd0e65913a1f;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0.3;12.942794;50.294019;2026-06-23
+images/1_netesny_svar_spoj/1203_6a3a534acffedd0e65913a49.jpg;1203;2026069;6a3a534acffedd0e65913a49;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;1;12.943061;50.29346;2026-06-23
+images/1_netesny_svar_spoj/1209_6a3a50f8cffedd0e65913a35.jpg;1209;2026069;6a3a50f8cffedd0e65913a35;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;2.4;12.942656;50.293851;2026-06-23
+images/1_netesny_svar_spoj/1207_6a3a4d21cffedd0e65913a13.jpg;1207;2026069;6a3a4d21cffedd0e65913a13;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;1.2;12.942954;50.294013;2026-06-23
+images/1_netesny_svar_spoj/1210_6a3a3d6fcffedd0e659139c6.jpg;1210;2026069;6a3a3d6fcffedd0e659139c6;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.9;12.942021;50.294463;2026-06-23
+images/1_netesny_svar_spoj/1334_6a212ec18dc3a20cd878aeea.jpg;1334;2025156;6a212ec18dc3a20cd878aeea;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0;18.834917;49.212517;2026-05-28
+images/4_necistoty/1336_6a7ee1403366ee41016d2f29.jpg;1336;2025144;6a7ee1403366ee41016d2f29;4;Nečistoty;4;Nečistota;1;Opravit;2.9;18.852707;49.188197;2026-08-14
+images/1_netesny_svar_spoj/1211_6a3a3d4ecffedd0e659139c1.jpg;1211;2026069;6a3a3d4ecffedd0e659139c1;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.3;12.941985;50.294461;2026-06-23
+images/2_mechanicka_porucha_poskozeni/1338_6a6aef1e30cca866d50a686b.jpg;1338;2025144;6a6aef1e30cca866d50a686b;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;3.9;18.851393;49.187834;2026-07-30
+images/1_netesny_svar_spoj/1345_6a6aefbe30cca866d50a6870.jpg;1345;2025144;6a6aefbe30cca866d50a6870;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;8.7;18.851993;49.187122;2026-07-30
+images/2_mechanicka_porucha_poskozeni/1347_6a6aece530cca866d50a6862.jpg;1347;2025144;6a6aece530cca866d50a6862;2;Mechanická porucha/poškození;2;Mechanická porucha;3;Opraveno;0.7;18.850874;49.186673;2026-07-30
+images/1_netesny_svar_spoj/1346_6a6aeec9f51b70b63f46fa77.jpg;1346;2025144;6a6aeec9f51b70b63f46fa77;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;0.6;18.85207;49.186927;2026-07-30
+images/1_netesny_svar_spoj/1343_6a6af1a0f51b70b63f46fa87.jpg;1343;2025144;6a6af1a0f51b70b63f46fa87;1;Netěsný svár/spoj;2;Mechanická porucha;3;Opraveno;1.9;18.852268;49.187369;2026-07-30
+images/5_degradace_materialu/1349_6a6af60f30cca866d50a689d.jpg;1349;2025144;6a6af60f30cca866d50a689d;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0.9;18.8515;49.18624;2026-08-13
+images/2_mechanicka_porucha_poskozeni/1341_6a6af398f51b70b63f46faa5.jpg;1341;2025144;6a6af398f51b70b63f46faa5;2;Mechanická porucha/poškození;2;Mechanická porucha;3;Opraveno;3.5;18.852099;49.187607;2026-07-30
+images/5_degradace_materialu/1351_6a6af6e230cca866d50a68a1.jpg;1351;2025144;6a6af6e230cca866d50a68a1;5;Degradace materiálu;6;Opraveno;3;Opraveno;1.2;18.851525;49.186083;2026-07-30
+images/2_mechanicka_porucha_poskozeni/1350_6a6af7b930cca866d50a68b0.jpg;1350;2025144;6a6af7b930cca866d50a68b0;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;1.1;18.850705;49.186195;2026-07-30
+images/2_mechanicka_porucha_poskozeni/1354_6a6af857f51b70b63f46fac4.jpg;1354;2025144;6a6af857f51b70b63f46fac4;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;9.5;18.851479;49.185704;2026-07-30
+images/2_mechanicka_porucha_poskozeni/1355_6a6af8c1f51b70b63f46fad2.jpg;1355;2025144;6a6af8c1f51b70b63f46fad2;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;2.3;18.851424;49.185601;2026-07-30
+images/2_mechanicka_porucha_poskozeni/1356_6a6af765f51b70b63f46fab6.jpg;1356;2025144;6a6af765f51b70b63f46fab6;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;47.3;18.851221;49.185736;2026-07-30
+images/2_mechanicka_porucha_poskozeni/1359_6a6af8c830cca866d50a68c4.jpg;1359;2025144;6a6af8c830cca866d50a68c4;2;Mechanická porucha/poškození;6;Opraveno;3;Opraveno;1;18.850806;49.185805;2026-07-30
+images/5_degradace_materialu/1357_6a6afa7df51b70b63f46fae2.jpg;1357;2025144;6a6afa7df51b70b63f46fae2;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;21.4;18.851085;49.185697;2026-07-30
+images/2_mechanicka_porucha_poskozeni/1363_6a588f4ae1f91ec6ffda9b64.jpg;1363;2026081;6a588f4ae1f91ec6ffda9b64;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0.1;15.990515;49.850673;2026-07-16
+images/2_mechanicka_porucha_poskozeni/1361_6a6af83130cca866d50a68b8.jpg;1361;2025144;6a6af83130cca866d50a68b8;2;Mechanická porucha/poškození;6;Opraveno;3;Opraveno;1.2;18.85052;49.185805;2026-07-30
+images/1_netesny_svar_spoj/1364_6a589018e1f91ec6ffda9b71.jpg;1364;2026081;6a589018e1f91ec6ffda9b71;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.1;15.990597;49.850634;2026-07-16
+images/1_netesny_svar_spoj/1365_6a588ff6e1f91ec6ffda9b6b.jpg;1365;2026081;6a588ff6e1f91ec6ffda9b6b;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.1;15.990619;49.850644;2026-07-16
+images/1_netesny_svar_spoj/1369_6a589920e1f91ec6ffda9c6c.jpg;1369;2026081;6a589920e1f91ec6ffda9c6c;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.3;15.990927;49.85059;2026-07-16
+images/1_netesny_svar_spoj/1366_6a589061e1f91ec6ffda9b77.jpg;1366;2026081;6a589061e1f91ec6ffda9b77;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.6;15.990617;49.850673;2026-07-16
+images/1_netesny_svar_spoj/1368_6a5890d7e1f91ec6ffda9b86.jpg;1368;2026081;6a5890d7e1f91ec6ffda9b86;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.1;15.990624;49.850712;2026-07-16
+images/1_netesny_svar_spoj/1367_6a589093e1f91ec6ffda9b7f.jpg;1367;2026081;6a589093e1f91ec6ffda9b7f;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.2;15.990649;49.850688;2026-07-16
+images/1_netesny_svar_spoj/1370_6a589b97e1f91ec6ffda9c87.jpg;1370;2026081;6a589b97e1f91ec6ffda9c87;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.1;15.990851;49.850749;2026-07-16
+images/1_netesny_svar_spoj/1374_6a5894e2e1f91ec6ffda9bdc.jpg;1374;2026081;6a5894e2e1f91ec6ffda9bdc;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.1;15.991248;49.850827;2026-07-16
+images/1_netesny_svar_spoj/1371_6a589132e1f91ec6ffda9b8d.jpg;1371;2026081;6a589132e1f91ec6ffda9b8d;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.4;15.990902;49.850805;2026-07-16
+images/1_netesny_svar_spoj/1373_6a58932fe1f91ec6ffda9bbc.jpg;1373;2026081;6a58932fe1f91ec6ffda9bbc;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.1;15.991023;49.850889;2026-07-16
+images/1_netesny_svar_spoj/1372_6a5892bfe1f91ec6ffda9bb4.jpg;1372;2026081;6a5892bfe1f91ec6ffda9bb4;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.2;15.990999;49.850888;2026-07-16
+images/2_mechanicka_porucha_poskozeni/1376_6a7d96a13366ee41016d26c8.jpg;1376;2026071;6a7d96a13366ee41016d26c8;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;2.7;15.242351;50.07109;2026-08-13
+images/2_mechanicka_porucha_poskozeni/1377_6a7d972c3366ee41016d26ca.jpg;1377;2026071;6a7d972c3366ee41016d26ca;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0.6;15.24254;50.071066;2026-08-13
+images/5_degradace_materialu/1378_6a7d97b83366ee41016d26ce.jpg;1378;2026071;6a7d97b83366ee41016d26ce;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;2.5;15.243082;50.070602;2026-08-13
+images/1_netesny_svar_spoj/1375_6a589488e1f91ec6ffda9bd7.jpg;1375;2026081;6a589488e1f91ec6ffda9bd7;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.1;15.991219;49.850872;2026-07-16
+images/2_mechanicka_porucha_poskozeni/1380_6a7d98d23366ee41016d26d6.jpg;1380;2026071;6a7d98d23366ee41016d26d6;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;1.6;15.244339;50.070799;2026-08-13
+images/2_mechanicka_porucha_poskozeni/1379_6a7d985b3366ee41016d26d2.jpg;1379;2026071;6a7d985b3366ee41016d26d2;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0.3;15.243573;50.07088;2026-08-13
+images/2_mechanicka_porucha_poskozeni/1382_6a7d99a33366ee41016d26df.jpg;1382;2026071;6a7d99a33366ee41016d26df;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0.5;15.244819;50.070902;2026-08-13
+images/1_netesny_svar_spoj/1381_6a7d99353366ee41016d26da.jpg;1381;2026071;6a7d99353366ee41016d26da;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;1;15.24471;50.070884;2026-08-13
+images/2_mechanicka_porucha_poskozeni/1383_6a7d99e33366ee41016d26e2.jpg;1383;2026071;6a7d99e33366ee41016d26e2;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;1.5;15.244837;50.070942;2026-08-13
+images/2_mechanicka_porucha_poskozeni/1384_6a7d9e223366ee41016d2707.jpg;1384;2026071;6a7d9e223366ee41016d2707;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0.5;15.244349;50.071154;2026-08-13
+images/2_mechanicka_porucha_poskozeni/1385_6a7d9dba3366ee41016d2703.jpg;1385;2026071;6a7d9dba3366ee41016d2703;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;1.2;15.244157;50.07116;2026-08-13
+images/2_mechanicka_porucha_poskozeni/1386_6a7d9d443366ee41016d26ff.jpg;1386;2026071;6a7d9d443366ee41016d26ff;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;4.3;15.244121;50.071254;2026-08-13
+images/2_mechanicka_porucha_poskozeni/1387_6a7d9b163366ee41016d26f2.jpg;1387;2026071;6a7d9b163366ee41016d26f2;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;9;15.244775;50.07134;2026-08-13
+images/1_netesny_svar_spoj/1388_6a7d9c033366ee41016d26f6.jpg;1388;2026071;6a7d9c033366ee41016d26f6;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;1.2;15.244775;50.071374;2026-08-13
+images/1_netesny_svar_spoj/1389_6a7d9c6a3366ee41016d26fb.jpg;1389;2026071;6a7d9c6a3366ee41016d26fb;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.7;15.244596;50.071742;2026-08-13
+images/2_mechanicka_porucha_poskozeni/1390_6a7da3593366ee41016d270c.jpg;1390;2026071;6a7da3593366ee41016d270c;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0.7;15.242928;50.071362;2026-08-13
+images/1_netesny_svar_spoj/1393_6a7daba23366ee41016d2727.jpg;1393;2026071;6a7daba23366ee41016d2727;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;1.9;15.242665;50.071635;2026-08-13
+images/1_netesny_svar_spoj/1392_6a7dab0e3366ee41016d2722.jpg;1392;2026071;6a7dab0e3366ee41016d2722;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;11.7;15.24277;50.071655;2026-08-13
+images/1_netesny_svar_spoj/1391_6a7da8663366ee41016d271b.jpg;1391;2026071;6a7da8663366ee41016d271b;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;9.4;15.243022;50.071705;2026-08-13
+images/1_netesny_svar_spoj/1394_6a7dac633366ee41016d272c.jpg;1394;2026071;6a7dac633366ee41016d272c;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;4.7;15.242452;50.071585;2026-08-13
+images/1_netesny_svar_spoj/1395_6a7d956b3366ee41016d26c3.jpg;1395;2026071;6a7d956b3366ee41016d26c3;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;3.8;15.242494;50.071571;2026-08-13
+images/1_netesny_svar_spoj/1398_6a3a5ad7cffedd0e65913a59.jpg;1398;2026069;6a3a5ad7cffedd0e65913a59;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;12.94292;50.294961;2026-06-23
+images/1_netesny_svar_spoj/1397_6a3a598dcffedd0e65913a54.jpg;1397;2026069;6a3a598dcffedd0e65913a54;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;12.942023;50.294465;2026-06-23
+images/1_netesny_svar_spoj/1399_6a3a5afecffedd0e65913a5d.jpg;1399;2026069;6a3a5afecffedd0e65913a5d;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;12.94292;50.294969;2026-06-23
+images/1_netesny_svar_spoj/1403_6a3a5c99cffedd0e65913a75.jpg;1403;2026069;6a3a5c99cffedd0e65913a75;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;12.943313;50.294233;2026-06-23
+images/1_netesny_svar_spoj/1402_6a3a5c25cffedd0e65913a70.jpg;1402;2026069;6a3a5c25cffedd0e65913a70;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;12.943237;50.29453;2026-06-23
+images/1_netesny_svar_spoj/1400_6a3a5bcbcffedd0e65913a62.jpg;1400;2026069;6a3a5bcbcffedd0e65913a62;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;12.943215;50.294556;2026-06-23
+images/1_netesny_svar_spoj/1401_6a3a5c01cffedd0e65913a68.jpg;1401;2026069;6a3a5c01cffedd0e65913a68;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;12.943215;50.294551;2026-06-23
+images/1_netesny_svar_spoj/1404_6a3a5cb3cffedd0e65913a79.jpg;1404;2026069;6a3a5cb3cffedd0e65913a79;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;12.943345;50.294235;2026-06-23
+images/1_netesny_svar_spoj/1405_6a3a5cedcffedd0e65913a7e.jpg;1405;2026069;6a3a5cedcffedd0e65913a7e;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;12.943342;50.29426;2026-06-23
+images/1_netesny_svar_spoj/1406_6a3a5d39cffedd0e65913a83.jpg;1406;2026069;6a3a5d39cffedd0e65913a83;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;12.943656;50.294252;2026-06-23
+images/1_netesny_svar_spoj/1407_6a3a5d7ccffedd0e65913a87.jpg;1407;2026069;6a3a5d7ccffedd0e65913a87;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;12.943681;50.294258;2026-06-23
+images/3_spatne_zpracovany_detail/1423_6abd17c23606f042ef790980.jpg;1423;202413402;6abd17c23606f042ef790980;3;Špatně zpracovaný detail;6;Opraveno;3;Opraveno;0;14.120299;50.119544;2026-06-24
+images/2_mechanicka_porucha_poskozeni/1409_6a3a5e49cffedd0e65913a91.jpg;1409;2026069;6a3a5e49cffedd0e65913a91;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0;12.942937;50.294044;2026-06-23
+images/1_netesny_svar_spoj/1408_6a3a5dedcffedd0e65913a8c.jpg;1408;2026069;6a3a5dedcffedd0e65913a8c;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;12.943143;50.294024;2026-06-23
+images/1_netesny_svar_spoj/1410_6a3a5f29cffedd0e65913a96.jpg;1410;2026069;6a3a5f29cffedd0e65913a96;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;12.942631;50.293848;2026-06-23
+images/2_mechanicka_porucha_poskozeni/1424_6aac126adb2d91e77cb11145.jpg;1424;202413403;6aac126adb2d91e77cb11145;2;Mechanická porucha/poškození;6;Opraveno;3;Opraveno;0;14.122562;50.119346;2026-06-24
+images/2_mechanicka_porucha_poskozeni/1426_6aac0996db2d91e77cb11134.jpg;1426;202413403;6aac0996db2d91e77cb11134;2;Mechanická porucha/poškození;6;Opraveno;3;Opraveno;0;14.123871;50.118254;2026-06-24
+images/1_netesny_svar_spoj/1427_6aac04bbdb2d91e77cb1112d.jpg;1427;202413403;6aac04bbdb2d91e77cb1112d;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;14.124187;50.117872;2026-06-24
+images/1_netesny_svar_spoj/1425_6aac113fdb2d91e77cb11141.jpg;1425;202413403;6aac113fdb2d91e77cb11141;1;Netěsný svár/spoj;1;Místo k pozorování;2;Pozorovat;0;14.123796;50.118965;2026-09-17
+images/1_netesny_svar_spoj/1429_6aabff76db2d91e77cb11122.jpg;1429;202413403;6aabff76db2d91e77cb11122;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;14.123135;50.117854;2026-06-24
+images/2_mechanicka_porucha_poskozeni/1432_6aaba77ce6b9afb4527f62c0.jpg;1432;202413402;6aaba77ce6b9afb4527f62c0;2;Mechanická porucha/poškození;6;Opraveno;3;Opraveno;0;14.121319;50.11789;2026-06-24
+images/1_netesny_svar_spoj/1435_6aabab04e6b9afb4527f62e7.jpg;1435;202413402;6aabab04e6b9afb4527f62e7;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;14.120623;50.118165;2026-09-17
+images/1_netesny_svar_spoj/1434_6aaba9d1e6b9afb4527f62cc.jpg;1434;202413402;6aaba9d1e6b9afb4527f62cc;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;14.121199;50.118231;2026-09-17
+images/2_mechanicka_porucha_poskozeni/1436_6aabaf4ee6b9afb4527f62f1.jpg;1436;202413402;6aabaf4ee6b9afb4527f62f1;2;Mechanická porucha/poškození;6;Opraveno;3;Opraveno;0;14.120184;50.118074;2026-06-24
+images/5_degradace_materialu/1438_6aabc447e6b9afb4527f630d.jpg;1438;202413402;6aabc447e6b9afb4527f630d;5;Degradace materiálu;6;Opraveno;3;Opraveno;0;14.121337;50.118928;2026-09-15
+images/1_netesny_svar_spoj/1441_6aabc12ae6b9afb4527f6305.jpg;1441;202413402;6aabc12ae6b9afb4527f6305;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;14.121177;50.118969;2026-06-24
+images/1_netesny_svar_spoj/1443_6aabdfcbe6b9afb4527f6341.jpg;1443;202413402;6aabdfcbe6b9afb4527f6341;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;14.120738;50.119143;2026-09-17
+images/1_netesny_svar_spoj/1444_6aabd3f3e6b9afb4527f6329.jpg;1444;202413402;6aabd3f3e6b9afb4527f6329;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;14.120643;50.119109;2026-06-24
+images/2_mechanicka_porucha_poskozeni/1442_6aabe3f4e6b9afb4527f6348.jpg;1442;202413402;6aabe3f4e6b9afb4527f6348;2;Mechanická porucha/poškození;6;Opraveno;3;Opraveno;0;14.120198;50.118969;2026-09-17
+images/1_netesny_svar_spoj/1445_6aabd5d6e6b9afb4527f632f.jpg;1445;202413402;6aabd5d6e6b9afb4527f632f;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;14.120632;50.11913;2026-06-24
+images/1_netesny_svar_spoj/1446_6aabd5f0e6b9afb4527f6332.jpg;1446;202413402;6aabd5f0e6b9afb4527f6332;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;14.120621;50.119145;2026-06-24
+images/1_netesny_svar_spoj/1447_6aabd607e6b9afb4527f6335.jpg;1447;202413402;6aabd607e6b9afb4527f6335;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;14.120616;50.119155;2026-06-24
+images/1_netesny_svar_spoj/1448_6abbd1ea3606f042ef790933.jpg;1448;202413402;6abbd1ea3606f042ef790933;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;14.120201;50.119242;2026-09-29
+images/2_mechanicka_porucha_poskozeni/1449_6abbbc863606f042ef7908f3.jpg;1449;202413402;6abbbc863606f042ef7908f3;2;Mechanická porucha/poškození;6;Opraveno;3;Opraveno;0;14.120145;50.119286;2026-06-24
+images/1_netesny_svar_spoj/1450_6abbbf673606f042ef790905.jpg;1450;202413402;6abbbf673606f042ef790905;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;14.120112;50.119298;2026-09-29
+images/1_netesny_svar_spoj/1451_6abbbea13606f042ef7908fd.jpg;1451;202413402;6abbbea13606f042ef7908fd;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;14.120113;50.119309;2026-09-29
+images/2_mechanicka_porucha_poskozeni/1457_6a86ad0456f372d75a47c34f.jpg;1457;2025148;6a86ad0456f372d75a47c34f;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0.8;17.733341;48.182077;2026-08-20
+images/2_mechanicka_porucha_poskozeni/1459_6a86adc256f372d75a47c45a.jpg;1459;2025148;6a86adc256f372d75a47c45a;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0.3;17.733686;48.181965;2026-08-20
+images/2_mechanicka_porucha_poskozeni/1458_6a86ad8d56f372d75a47c417.jpg;1458;2025148;6a86ad8d56f372d75a47c417;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;3.4;17.733519;48.181871;2026-08-20
+images/6_nevyplneno/1460_6a86ae4056f372d75a47c461.jpg;1460;2025148;6a86ae4056f372d75a47c461;6;Nevyplněno;3;Tep. anomálie bez klasifikace;2;Pozorovat;0.6;17.733705;48.181955;2026-08-20
+images/4_necistoty/1461_6a86b07c56f372d75a47c48e.jpg;1461;2025148;6a86b07c56f372d75a47c48e;4;Nečistoty;4;Nečistota;1;Opravit;2.7;17.734011;48.182006;2026-08-20
+images/6_nevyplneno/1462_6a86ae9456f372d75a47c466.jpg;1462;2025148;6a86ae9456f372d75a47c466;6;Nevyplněno;3;Tep. anomálie bez klasifikace;2;Pozorovat;0.2;17.733749;48.182102;2026-08-20
+images/6_nevyplneno/1463_6a86aec156f372d75a47c46b.jpg;1463;2025148;6a86aec156f372d75a47c46b;6;Nevyplněno;3;Tep. anomálie bez klasifikace;2;Pozorovat;0.3;17.733868;48.182159;2026-08-20
+images/2_mechanicka_porucha_poskozeni/1464_6a86b04e56f372d75a47c489.jpg;1464;2025148;6a86b04e56f372d75a47c489;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;6.7;17.734178;48.182097;2026-08-20
+images/2_mechanicka_porucha_poskozeni/1465_6a86b00956f372d75a47c483.jpg;1465;2025148;6a86b00956f372d75a47c483;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;1.1;17.734502;48.18228;2026-08-20
+images/2_mechanicka_porucha_poskozeni/1466_6a86afd956f372d75a47c47f.jpg;1466;2025148;6a86afd956f372d75a47c47f;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;4;17.73492;48.182505;2026-08-20
+images/6_nevyplneno/1467_6a86b10856f372d75a47c493.jpg;1467;2025148;6a86b10856f372d75a47c493;6;Nevyplněno;3;Tep. anomálie bez klasifikace;2;Pozorovat;6;17.735112;48.182583;2026-08-20
+images/4_necistoty/1468_6a86af9a56f372d75a47c47a.jpg;1468;2025148;6a86af9a56f372d75a47c47a;4;Nečistoty;4;Nečistota;1;Opravit;3;17.735124;48.182621;2026-08-20
+images/2_mechanicka_porucha_poskozeni/1470_6a86af4b56f372d75a47c470.jpg;1470;2025148;6a86af4b56f372d75a47c470;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0.4;17.734867;48.182824;2026-08-20
+images/6_nevyplneno/1469_6a86af8d56f372d75a47c474.jpg;1469;2025148;6a86af8d56f372d75a47c474;6;Nevyplněno;5;Záplaty;2;Pozorovat;1.9;17.735144;48.182638;2026-08-20
+images/6_nevyplneno/1473_6a86b5e856f372d75a47c700.jpg;1473;2025148;6a86b5e856f372d75a47c700;6;Nevyplněno;3;Tep. anomálie bez klasifikace;2;Pozorovat;0.9;17.736477;48.181461;2026-08-20
+images/6_nevyplneno/1472_6a86b1a756f372d75a47c57f.jpg;1472;2025148;6a86b1a756f372d75a47c57f;6;Nevyplněno;3;Tep. anomálie bez klasifikace;2;Pozorovat;0.9;17.736157;48.181716;2026-08-20
+images/6_nevyplneno/1471_6a86b48256f372d75a47c6db.jpg;1471;2025148;6a86b48256f372d75a47c6db;6;Nevyplněno;3;Tep. anomálie bez klasifikace;2;Pozorovat;0.6;17.736067;48.182192;2026-08-20
+images/6_nevyplneno/1474_6a86b68e56f372d75a47c706.jpg;1474;2025148;6a86b68e56f372d75a47c706;6;Nevyplněno;3;Tep. anomálie bez klasifikace;2;Pozorovat;13.6;17.737052;48.180903;2026-08-20
+images/6_nevyplneno/1475_6a86b6bb56f372d75a47c7c8.jpg;1475;2025148;6a86b6bb56f372d75a47c7c8;6;Nevyplněno;3;Tep. anomálie bez klasifikace;2;Pozorovat;0.4;17.737275;48.180866;2026-08-20
+images/6_nevyplneno/1476_6a86b8b356f372d75a47c7cd.jpg;1476;2025148;6a86b8b356f372d75a47c7cd;6;Nevyplněno;3;Tep. anomálie bez klasifikace;2;Pozorovat;2;17.736105;48.180416;2026-08-20
+images/6_nevyplneno/1477_6a86b8d056f372d75a47c7d2.jpg;1477;2025148;6a86b8d056f372d75a47c7d2;6;Nevyplněno;3;Tep. anomálie bez klasifikace;2;Pozorovat;2.7;17.736206;48.180323;2026-08-20
+images/6_nevyplneno/1478_6a86b8e856f372d75a47c7d7.jpg;1478;2025148;6a86b8e856f372d75a47c7d7;6;Nevyplněno;3;Tep. anomálie bez klasifikace;2;Pozorovat;1.4;17.736255;48.180276;2026-08-20
+images/6_nevyplneno/1479_6a86b8f656f372d75a47c7dc.jpg;1479;2025148;6a86b8f656f372d75a47c7dc;6;Nevyplněno;3;Tep. anomálie bez klasifikace;2;Pozorovat;0.2;17.736287;48.180241;2026-08-20
+images/1_netesny_svar_spoj/1593_6a588f04e1f91ec6ffda9b5f.jpg;1593;2026081;6a588f04e1f91ec6ffda9b5f;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.990562;49.850618;2026-07-16
+images/4_necistoty/1483_6a86b9e156f372d75a47c7fc.jpg;1483;2025148;6a86b9e156f372d75a47c7fc;4;Nečistoty;4;Nečistota;2;Pozorovat;3.6;17.73607;48.179972;2026-08-20
+images/4_necistoty/1482_6a86b9c556f372d75a47c7f3.jpg;1482;2025148;6a86b9c556f372d75a47c7f3;4;Nečistoty;4;Nečistota;2;Pozorovat;1.2;17.736035;48.180004;2026-08-20
+images/4_necistoty/1481_6a86b99b56f372d75a47c7e7.jpg;1481;2025148;6a86b99b56f372d75a47c7e7;4;Nečistoty;3;Tep. anomálie bez klasifikace;2;Pozorovat;3.8;17.736006;48.180012;2026-08-20
+images/1_netesny_svar_spoj/1594_6a5891ade1f91ec6ffda9b95.jpg;1594;2026081;6a5891ade1f91ec6ffda9b95;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.990901;49.850795;2026-07-16
+images/1_netesny_svar_spoj/1597_6a589234e1f91ec6ffda9baa.jpg;1597;2026081;6a589234e1f91ec6ffda9baa;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.990955;49.850811;2026-07-16
+images/1_netesny_svar_spoj/1595_6a5891c8e1f91ec6ffda9b9a.jpg;1595;2026081;6a5891c8e1f91ec6ffda9b9a;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.990916;49.850801;2026-07-16
+images/1_netesny_svar_spoj/1596_6a5891f6e1f91ec6ffda9ba2.jpg;1596;2026081;6a5891f6e1f91ec6ffda9ba2;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.990929;49.850794;2026-07-16
+images/2_mechanicka_porucha_poskozeni/1598_6a589250e1f91ec6ffda9baf.jpg;1598;2026081;6a589250e1f91ec6ffda9baf;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0;15.990956;49.850807;2026-07-16
+images/1_netesny_svar_spoj/1599_6a58934be1f91ec6ffda9bc3.jpg;1599;2026081;6a58934be1f91ec6ffda9bc3;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.991029;49.85089;2026-07-16
+images/1_netesny_svar_spoj/1602_6a58952ee1f91ec6ffda9be2.jpg;1602;2026081;6a58952ee1f91ec6ffda9be2;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.991263;49.850816;2026-07-16
+images/1_netesny_svar_spoj/1600_6a5893bde1f91ec6ffda9bca.jpg;1600;2026081;6a5893bde1f91ec6ffda9bca;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.991115;49.850899;2026-07-16
+images/1_netesny_svar_spoj/1601_6a58941ae1f91ec6ffda9bd1.jpg;1601;2026081;6a58941ae1f91ec6ffda9bd1;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.991136;49.850934;2026-07-16
+images/1_netesny_svar_spoj/1603_6a5895d1e1f91ec6ffda9be6.jpg;1603;2026081;6a5895d1e1f91ec6ffda9be6;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.991335;49.850771;2026-07-16
+images/1_netesny_svar_spoj/1604_6a5895ede1f91ec6ffda9bec.jpg;1604;2026081;6a5895ede1f91ec6ffda9bec;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.991341;49.850772;2026-07-16
+images/1_netesny_svar_spoj/1605_6a589604e1f91ec6ffda9bf3.jpg;1605;2026081;6a589604e1f91ec6ffda9bf3;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.991344;49.850762;2026-07-16
+images/1_netesny_svar_spoj/1607_6a58968ee1f91ec6ffda9c01.jpg;1607;2026081;6a58968ee1f91ec6ffda9c01;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.991228;49.850745;2026-07-16
+images/1_netesny_svar_spoj/1606_6a58963ee1f91ec6ffda9bf9.jpg;1606;2026081;6a58963ee1f91ec6ffda9bf9;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.991352;49.850768;2026-07-16
+images/1_netesny_svar_spoj/1608_6a5896c1e1f91ec6ffda9c05.jpg;1608;2026081;6a5896c1e1f91ec6ffda9c05;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.991225;49.850716;2026-07-16
+images/1_netesny_svar_spoj/1610_6a58978ae1f91ec6ffda9c10.jpg;1610;2026081;6a58978ae1f91ec6ffda9c10;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.991097;49.85066;2026-07-16
+images/1_netesny_svar_spoj/1611_6a5897d2e1f91ec6ffda9c14.jpg;1611;2026081;6a5897d2e1f91ec6ffda9c14;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.991078;49.85065;2026-07-16
+images/1_netesny_svar_spoj/1609_6a589729e1f91ec6ffda9c0b.jpg;1609;2026081;6a589729e1f91ec6ffda9c0b;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.991122;49.850671;2026-07-16
+images/1_netesny_svar_spoj/1612_6a58988fe1f91ec6ffda9c18.jpg;1612;2026081;6a58988fe1f91ec6ffda9c18;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.99102;49.850635;2026-07-16
+images/1_netesny_svar_spoj/1613_6a5898bce1f91ec6ffda9c1d.jpg;1613;2026081;6a5898bce1f91ec6ffda9c1d;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.991056;49.850641;2026-07-16
+images/1_netesny_svar_spoj/1614_6a58996ae1f91ec6ffda9c71.jpg;1614;2026081;6a58996ae1f91ec6ffda9c71;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.990905;49.850571;2026-07-16
+images/1_netesny_svar_spoj/1615_6a58998ee1f91ec6ffda9c75.jpg;1615;2026081;6a58998ee1f91ec6ffda9c75;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.990907;49.850575;2026-07-16
+images/1_netesny_svar_spoj/1616_6a5899cfe1f91ec6ffda9c7a.jpg;1616;2026081;6a5899cfe1f91ec6ffda9c7a;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.990873;49.850573;2026-07-16
+images/1_netesny_svar_spoj/1617_6a589a31e1f91ec6ffda9c7f.jpg;1617;2026081;6a589a31e1f91ec6ffda9c7f;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.990849;49.850551;2026-07-16
+images/1_netesny_svar_spoj/1618_6a589a78e1f91ec6ffda9c83.jpg;1618;2026081;6a589a78e1f91ec6ffda9c83;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.990858;49.850553;2026-07-16
+images/1_netesny_svar_spoj/1619_6a589c06e1f91ec6ffda9c8b.jpg;1619;2026081;6a589c06e1f91ec6ffda9c8b;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.990562;49.850617;2026-07-16
+images/5_degradace_materialu/1638_6a685dff30cca866d50a62fd.jpg;1638;2026145;6a685dff30cca866d50a62fd;5;Degradace materiálu;1;Místo k pozorování;2;Pozorovat;0;13.880172;50.66873;2026-07-28
+images/1_netesny_svar_spoj/1633_6a6869b030cca866d50a6331.jpg;1633;2026145;6a6869b030cca866d50a6331;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;13.878702;50.668592;2026-07-28
+images/1_netesny_svar_spoj/1634_6a68526530cca866d50a62b9.jpg;1634;2026145;6a68526530cca866d50a62b9;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;13.879443;50.668223;2026-07-28
+images/2_mechanicka_porucha_poskozeni/1635_6a68559b30cca866d50a62d0.jpg;1635;2026145;6a68559b30cca866d50a62d0;2;Mechanická porucha/poškození;6;Opraveno;3;Opraveno;0;13.879442;50.668452;2026-07-28
+images/1_netesny_svar_spoj/1640_6a6861a230cca866d50a6307.jpg;1640;2026145;6a6861a230cca866d50a6307;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;13.88008;50.668992;2026-07-28
+images/1_netesny_svar_spoj/1642_6a68621f30cca866d50a630b.jpg;1642;2026145;6a68621f30cca866d50a630b;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;13.879787;50.668924;2026-07-28
+images/1_netesny_svar_spoj/1641_6a68652930cca866d50a630f.jpg;1641;2026145;6a68652930cca866d50a630f;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;13.879968;50.669016;2026-07-28
+images/1_netesny_svar_spoj/1639_6a685ece30cca866d50a62ff.jpg;1639;2026145;6a685ece30cca866d50a62ff;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;13.880369;50.6689;2026-07-28
+images/2_mechanicka_porucha_poskozeni/1647_6a6859c930cca866d50a62d8.jpg;1647;2026145;6a6859c930cca866d50a62d8;2;Mechanická porucha/poškození;1;Místo k pozorování;2;Pozorovat;0;13.879742;50.668641;2026-07-28
+images/1_netesny_svar_spoj/1644_6a6852d930cca866d50a62bf.jpg;1644;2026145;6a6852d930cca866d50a62bf;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;13.879434;50.668243;2026-07-28
+images/1_netesny_svar_spoj/1648_6a685bab30cca866d50a62db.jpg;1648;2026145;6a685bab30cca866d50a62db;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;13.879588;50.668738;2026-07-28
+images/1_netesny_svar_spoj/1645_6a68531930cca866d50a62c7.jpg;1645;2026145;6a68531930cca866d50a62c7;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;13.87946;50.668249;2026-07-28
+images/1_netesny_svar_spoj/1650_6a685be330cca866d50a62e3.jpg;1650;2026145;6a685be330cca866d50a62e3;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;13.879525;50.668725;2026-07-28
+images/1_netesny_svar_spoj/1649_6a685bc530cca866d50a62de.jpg;1649;2026145;6a685bc530cca866d50a62de;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;13.879571;50.668734;2026-07-28
+images/1_netesny_svar_spoj/1651_6a685bf830cca866d50a62e7.jpg;1651;2026145;6a685bf830cca866d50a62e7;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;13.879514;50.668722;2026-07-28
+images/1_netesny_svar_spoj/1652_6a685c1230cca866d50a62ea.jpg;1652;2026145;6a685c1230cca866d50a62ea;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;13.879496;50.668718;2026-07-28
+images/1_netesny_svar_spoj/1654_6a685c4930cca866d50a62f1.jpg;1654;2026145;6a685c4930cca866d50a62f1;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;13.879437;50.668706;2026-07-28
+images/1_netesny_svar_spoj/1653_6a685c3530cca866d50a62ed.jpg;1653;2026145;6a685c3530cca866d50a62ed;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;13.879457;50.66871;2026-07-28
+images/1_netesny_svar_spoj/1655_6a685c6030cca866d50a62f4.jpg;1655;2026145;6a685c6030cca866d50a62f4;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;13.879425;50.668703;2026-07-28
+images/1_netesny_svar_spoj/1656_6a685c7e30cca866d50a62f8.jpg;1656;2026145;6a685c7e30cca866d50a62f8;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;13.879335;50.668684;2026-07-28
+images/5_degradace_materialu/1657_6a68665f30cca866d50a6318.jpg;1657;2026145;6a68665f30cca866d50a6318;5;Degradace materiálu;6;Opraveno;3;Opraveno;0;13.878749;50.66883;2026-07-28
+images/5_degradace_materialu/1658_6a6866e230cca866d50a631c.jpg;1658;2026145;6a6866e230cca866d50a631c;5;Degradace materiálu;6;Opraveno;3;Opraveno;0;13.878375;50.66875;2026-07-28
+images/5_degradace_materialu/1659_6a68671830cca866d50a6320.jpg;1659;2026145;6a68671830cca866d50a6320;5;Degradace materiálu;6;Opraveno;3;Opraveno;0;13.878218;50.668717;2026-07-28
+images/5_degradace_materialu/1660_6a6867f130cca866d50a6325.jpg;1660;2026145;6a6867f130cca866d50a6325;5;Degradace materiálu;6;Opraveno;3;Opraveno;0;13.878513;50.668666;2026-07-28
+images/5_degradace_materialu/1661_6a68684a30cca866d50a6329.jpg;1661;2026145;6a68684a30cca866d50a6329;5;Degradace materiálu;6;Opraveno;3;Opraveno;0;13.878754;50.668718;2026-07-28
+images/5_degradace_materialu/1662_6a6868f530cca866d50a632d.jpg;1662;2026145;6a6868f530cca866d50a632d;5;Degradace materiálu;6;Opraveno;3;Opraveno;0;13.878617;50.668574;2026-07-28
+images/1_netesny_svar_spoj/1663_6a6869fd30cca866d50a6337.jpg;1663;2026145;6a6869fd30cca866d50a6337;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;13.87847;50.66857;2026-07-28
+images/5_degradace_materialu/1664_6a686a1a30cca866d50a633a.jpg;1664;2026145;6a686a1a30cca866d50a633a;5;Degradace materiálu;6;Opraveno;3;Opraveno;0;13.878483;50.668546;2026-07-28
+images/5_degradace_materialu/1665_6a686b8a30cca866d50a633e.jpg;1665;2026145;6a686b8a30cca866d50a633e;5;Degradace materiálu;6;Opraveno;3;Opraveno;0;13.878677;50.668359;2026-07-28
+images/5_degradace_materialu/1808_6a69fbcb30cca866d50a6859.jpg;1808;2025156;6a69fbcb30cca866d50a6859;5;Degradace materiálu;3;Tep. anomálie bez klasifikace;1;Opravit;0;18.835778;49.214595;2026-09-11
+images/5_degradace_materialu/1666_6a686ef730cca866d50a6342.jpg;1666;2026145;6a686ef730cca866d50a6342;5;Degradace materiálu;6;Opraveno;3;Opraveno;0;13.880378;50.668763;2026-07-28
+images/4_necistoty/1810_6a7ee1093366ee41016d2f26.jpg;1810;2025144;6a7ee1093366ee41016d2f26;4;Nečistoty;4;Nečistota;1;Opravit;0;18.852266;49.188289;2026-08-14
+images/2_mechanicka_porucha_poskozeni/1811_6a6af9a330cca866d50a68cc.jpg;1811;2025144;6a6af9a330cca866d50a68cc;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0;18.851318;49.185737;2026-07-30
+images/2_mechanicka_porucha_poskozeni/1812_6a6afacc30cca866d50a68d1.jpg;1812;2025144;6a6afacc30cca866d50a68d1;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0;18.851032;49.185683;2026-07-30
+images/3_spatne_zpracovany_detail/1816_6a6b005d30cca866d50a68e3.jpg;1816;2025144;6a6b005d30cca866d50a68e3;3;Špatně zpracovaný detail;4;Nečistota;1;Opravit;0;18.849918;49.186151;2026-08-10
+images/2_mechanicka_porucha_poskozeni/1814_6a6afc5130cca866d50a68da.jpg;1814;2025144;6a6afc5130cca866d50a68da;2;Mechanická porucha/poškození;6;Opraveno;3;Opraveno;0;18.851395;49.185962;2026-07-30
+images/2_mechanicka_porucha_poskozeni/1813_6a6afbea30cca866d50a68d5.jpg;1813;2025144;6a6afbea30cca866d50a68d5;2;Mechanická porucha/poškození;6;Opraveno;3;Opraveno;0;18.851416;49.185958;2026-07-30
+images/5_degradace_materialu/1815_6a6afe5e30cca866d50a68de.jpg;1815;2025144;6a6afe5e30cca866d50a68de;5;Degradace materiálu;2;Mechanická porucha;3;Opraveno;0;18.850501;49.186749;2026-07-30
+images/2_mechanicka_porucha_poskozeni/1956_6a7d9a243366ee41016d26e6.jpg;1956;2026071;6a7d9a243366ee41016d26e6;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0;15.244837;50.070932;2026-08-13
+images/4_necistoty/1976_6a7ee0403366ee41016d2f19.jpg;1976;2025144;6a7ee0403366ee41016d2f19;4;Nečistoty;4;Nečistota;1;Opravit;0;18.851551;49.188422;2026-08-14
+images/4_necistoty/1977_6a7ee07b3366ee41016d2f1c.jpg;1977;2025144;6a7ee07b3366ee41016d2f1c;4;Nečistoty;4;Nečistota;1;Opravit;0;18.851639;49.188407;2026-08-14
+images/1_netesny_svar_spoj/1957_6a7d9a913366ee41016d26ee.jpg;1957;2026071;6a7d9a913366ee41016d26ee;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.244767;50.07095;2026-08-13
+images/4_necistoty/1978_6a7ee0c03366ee41016d2f20.jpg;1978;2025144;6a7ee0c03366ee41016d2f20;4;Nečistoty;4;Nečistota;1;Opravit;0;18.851882;49.188362;2026-08-14
+images/4_necistoty/1979_6a7ee0e33366ee41016d2f23.jpg;1979;2025144;6a7ee0e33366ee41016d2f23;4;Nečistoty;4;Nečistota;1;Opravit;0;18.852117;49.188313;2026-08-14
+images/2_mechanicka_porucha_poskozeni/1982_6a7ee40f3366ee41016d2f7f.jpg;1982;2025144;6a7ee40f3366ee41016d2f7f;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0;18.851461;49.185993;2026-08-14
+images/5_degradace_materialu/1981_6a7ee3493366ee41016d2f7c.jpg;1981;2025144;6a7ee3493366ee41016d2f7c;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.851426;49.185935;2026-08-14
+images/3_spatne_zpracovany_detail/1980_6a7ee2bb3366ee41016d2f74.jpeg;1980;2025144;6a7ee2bb3366ee41016d2f74;3;Špatně zpracovaný detail;3;Tep. anomálie bez klasifikace;3;Opraveno;0;18.850644;49.186657;
+images/5_degradace_materialu/1983_6a7ee4223366ee41016d2f81.jpg;1983;2025144;6a7ee4223366ee41016d2f81;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;18.851459;49.185969;2026-08-14
+images/5_degradace_materialu/2005_6a847a7bfdd552d9ba444053.jpeg;2005;202615401;6a847a7bfdd552d9ba444053;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;15.230902;50.071547;2026-08-18
+images/2_mechanicka_porucha_poskozeni/2008_6a84841cfdd552d9ba444058.jpeg;2008;202615401;6a84841cfdd552d9ba444058;2;Mechanická porucha/poškození;6;Opraveno;3;Opraveno;0;15.229805;50.07102;2026-08-14
+images/2_mechanicka_porucha_poskozeni/2009_6a849036fdd552d9ba444061.jpeg;2009;202615401;6a849036fdd552d9ba444061;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0;15.230593;50.071212;2026-08-18
+images/5_degradace_materialu/2007_6a849e5156f372d75a47c0ac.jpeg;2007;202615401;6a849e5156f372d75a47c0ac;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;15.229779;50.071459;2026-08-18
+images/6_nevyplneno/2021_6a86e43509ea3647e1d9ed5c.jpg;2021;2026145;6a86e43509ea3647e1d9ed5c;6;Nevyplněno;6;Opraveno;3;Opraveno;0;13.87956;50.668732;
+images/1_netesny_svar_spoj/2023_6a9017fc52552b397c32f2db.jpeg;2023;2023004;6a9017fc52552b397c32f2db;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;15.751233;50.058193;2026-08-27
+images/6_nevyplneno/2011_6a849b9dfdd552d9ba44407a.jpeg;2011;202615401;6a849b9dfdd552d9ba44407a;6;Nevyplněno;6;Opraveno;3;Opraveno;0;15.230353;50.071454;2026-08-11
+images/6_nevyplneno/2010_6a849136fdd552d9ba44406c.jpeg;2010;202615401;6a849136fdd552d9ba44406c;6;Nevyplněno;2;Mechanická porucha;1;Opravit;0;15.230101;50.071015;2026-08-18
+images/1_netesny_svar_spoj/2024_6a9017dd52552b397c32f2d8.jpeg;2024;2023004;6a9017dd52552b397c32f2d8;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;15.751232;50.058194;2026-08-27
+images/6_nevyplneno/2022_6a90099352552b397c32f28d.jpg;2022;2023004;6a90099352552b397c32f28d;6;Nevyplněno;6;Opraveno;3;Opraveno;0;15.751237;50.058192;
+images/2_mechanicka_porucha_poskozeni/2030_6aaa3a88bd8f0820410c3495.jpg;2030;2026160;6aaa3a88bd8f0820410c3495;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;1.4;15.779698;50.199144;2026-09-16
+images/1_netesny_svar_spoj/2026_6a900a1c52552b397c32f2b5.jpg;2026;2023004;6a900a1c52552b397c32f2b5;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.751225;50.058226;2026-08-27
+images/2_mechanicka_porucha_poskozeni/2038_6aaa40f3bd8f0820410c34b7.jpg;2038;2026160;6aaa40f3bd8f0820410c34b7;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0.4;15.780318;50.199597;2026-09-16
+images/1_netesny_svar_spoj/2027_6a900a3952552b397c32f2c0.jpg;2027;2023004;6a900a3952552b397c32f2c0;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.751228;50.058227;2026-08-27
+images/1_netesny_svar_spoj/2025_6a9017bc52552b397c32f2cc.jpeg;2025;2023004;6a9017bc52552b397c32f2cc;1;Netěsný svár/spoj;6;Opraveno;3;Opraveno;0;15.751229;50.058192;2026-08-27
+images/1_netesny_svar_spoj/2051_6aaa485cbd8f0820410c34e1.jpg;2051;2026160;6aaa485cbd8f0820410c34e1;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.3;15.78189;50.199191;2026-09-16
+images/2_mechanicka_porucha_poskozeni/2052_6ab61bee25d943bd0b523117.jpg;2052;2026168;6ab61bee25d943bd0b523117;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;14.3;15.284042;49.942849;2026-09-25
+images/6_nevyplneno/2054_6ab6195a25d943bd0b5230de.jpg;2054;2026168;6ab6195a25d943bd0b5230de;6;Nevyplněno;1;Místo k pozorování;2;Pozorovat;0.1;15.284888;49.94242;2026-09-25
+images/6_nevyplneno/2055_6ab619ac25d943bd0b5230ea.jpg;2055;2026168;6ab619ac25d943bd0b5230ea;6;Nevyplněno;1;Místo k pozorování;2;Pozorovat;0.2;15.285027;49.942407;2026-09-25
+images/2_mechanicka_porucha_poskozeni/2053_6ab61abe25d943bd0b523109.jpg;2053;2026168;6ab61abe25d943bd0b523109;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0.4;15.28455;49.942796;2026-09-25
+images/6_nevyplneno/2056_6ab618c125d943bd0b5230cf.jpg;2056;2026168;6ab618c125d943bd0b5230cf;6;Nevyplněno;1;Místo k pozorování;2;Pozorovat;0.3;15.284749;49.942158;2026-09-25
+images/6_nevyplneno/2057_6ab6185725d943bd0b5230c3.jpg;2057;2026168;6ab6185725d943bd0b5230c3;6;Nevyplněno;1;Místo k pozorování;2;Pozorovat;0.7;15.284912;49.942085;2026-09-25
+images/6_nevyplneno/2060_6ab61e8f25d943bd0b523124.jpg;2060;2026168;6ab61e8f25d943bd0b523124;6;Nevyplněno;1;Místo k pozorování;2;Pozorovat;4.9;15.283862;49.941696;2026-09-25
+images/1_netesny_svar_spoj/2061_6ab6265325d943bd0b52317d.jpg;2061;2026168;6ab6265325d943bd0b52317d;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.8;15.284318;49.941468;2026-09-25
+images/6_nevyplneno/2062_6ab616ed25d943bd0b5230a5.jpg;2062;2026168;6ab616ed25d943bd0b5230a5;6;Nevyplněno;1;Místo k pozorování;2;Pozorovat;1.1;15.284965;49.941534;2026-09-25
+images/1_netesny_svar_spoj/2064_6ab6235325d943bd0b523150.jpg;2064;2026168;6ab6235325d943bd0b523150;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.2;15.284957;49.941357;2026-09-25
+images/1_netesny_svar_spoj/2065_6ab6270125d943bd0b52318e.jpg;2065;2026168;6ab6270125d943bd0b52318e;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;26;15.284327;49.941329;2026-09-25
+images/1_netesny_svar_spoj/2067_6ab624f825d943bd0b52316e.jpg;2067;2026168;6ab624f825d943bd0b52316e;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;1.9;15.285574;49.941225;2026-09-25
+images/6_nevyplneno/2070_6ab6275125d943bd0b52319c.jpg;2070;2026168;6ab6275125d943bd0b52319c;6;Nevyplněno;1;Místo k pozorování;2;Pozorovat;1.1;15.284272;49.941254;2026-09-25
+images/6_nevyplneno/2074_6ab62a5d25d943bd0b5231ba.jpg;2074;2026168;6ab62a5d25d943bd0b5231ba;6;Nevyplněno;1;Místo k pozorování;2;Pozorovat;0.1;15.28443;49.94104;2026-09-25
+images/6_nevyplneno/2076_6ab62a2c25d943bd0b5231ab.jpg;2076;2026168;6ab62a2c25d943bd0b5231ab;6;Nevyplněno;1;Místo k pozorování;2;Pozorovat;0.7;15.284463;49.941008;2026-09-25
+images/6_nevyplneno/2080_6ab62fb625d943bd0b5231e3.jpg;2080;2026168;6ab62fb625d943bd0b5231e3;6;Nevyplněno;1;Místo k pozorování;2;Pozorovat;1.4;15.283323;49.94063;2026-09-25
+images/6_nevyplneno/2078_6ab62b6b25d943bd0b5231c9.jpg;2078;2026168;6ab62b6b25d943bd0b5231c9;6;Nevyplněno;1;Místo k pozorování;2;Pozorovat;1;15.284431;49.940861;2026-09-25
+images/1_netesny_svar_spoj/2083_6ab630c925d943bd0b5231ee.jpg;2083;2026168;6ab630c925d943bd0b5231ee;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.1;15.285039;49.94081;2026-09-25
+images/6_nevyplneno/2091_6ab6342d25d943bd0b52320b.jpg;2091;2026168;6ab6342d25d943bd0b52320b;6;Nevyplněno;4;Nečistota;2;Pozorovat;0.4;15.286144;49.940875;2026-09-25
+images/1_netesny_svar_spoj/2092_6ab6386425d943bd0b52321a.jpg;2092;2026168;6ab6386425d943bd0b52321a;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;1.2;15.286311;49.939761;2026-09-25
+images/1_netesny_svar_spoj/2093_6ab6393825d943bd0b523227.jpg;2093;2026168;6ab6393825d943bd0b523227;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;8;15.287144;49.939766;2026-09-25
+images/2_mechanicka_porucha_poskozeni/2094_6ab63a0125d943bd0b523241.jpg;2094;2026168;6ab63a0125d943bd0b523241;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;4.2;15.288129;49.939666;2026-09-25
+images/1_netesny_svar_spoj/2099_6ab63c5c25d943bd0b52324b.jpg;2099;2026168;6ab63c5c25d943bd0b52324b;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.9;15.287152;49.939356;2026-09-25
+images/2_mechanicka_porucha_poskozeni/2100_6ab63d4525d943bd0b52328f.jpg;2100;2026168;6ab63d4525d943bd0b52328f;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;7.9;15.28685;49.939318;2026-09-25
+images/6_nevyplneno/2101_6ab63dcb25d943bd0b52329a.jpg;2101;2026168;6ab63dcb25d943bd0b52329a;6;Nevyplněno;2;Mechanická porucha;1;Opravit;1.7;15.286278;49.939292;2026-09-25
+images/2_mechanicka_porucha_poskozeni/2102_6ab63dfa25d943bd0b5232a7.jpg;2102;2026168;6ab63dfa25d943bd0b5232a7;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;13.1;15.286243;49.9392;2026-09-25
+images/6_nevyplneno/2103_6ab63e4d25d943bd0b5232b5.jpg;2103;2026168;6ab63e4d25d943bd0b5232b5;6;Nevyplněno;5;Záplaty;2;Pozorovat;0.5;15.286491;49.939185;2026-09-25
+images/3_spatne_zpracovany_detail/2104_6ab63e9c25d943bd0b5232c1.jpg;2104;2026168;6ab63e9c25d943bd0b5232c1;3;Špatně zpracovaný detail;2;Mechanická porucha;1;Opravit;8.7;15.286649;49.93912;2026-09-25
+images/2_mechanicka_porucha_poskozeni/2106_6ab63f3f25d943bd0b5232cd.jpg;2106;2026168;6ab63f3f25d943bd0b5232cd;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;1;15.286317;49.938892;2026-09-25
+images/1_netesny_svar_spoj/2108_6ab63ff725d943bd0b5232ec.jpg;2108;2026168;6ab63ff725d943bd0b5232ec;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;1.2;15.286767;49.938599;2026-09-25
+images/1_netesny_svar_spoj/2107_6ab63fb625d943bd0b5232dc.jpg;2107;2026168;6ab63fb625d943bd0b5232dc;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.4;15.286538;49.938618;2026-09-25
+images/6_nevyplneno/2110_6ab6402125d943bd0b5232fa.jpg;2110;2026168;6ab6402125d943bd0b5232fa;6;Nevyplněno;2;Mechanická porucha;1;Opravit;4.9;15.286998;49.938579;2026-09-25
+images/3_spatne_zpracovany_detail/2109_6ab643b425d943bd0b523370.jpg;2109;2026168;6ab643b425d943bd0b523370;3;Špatně zpracovaný detail;2;Mechanická porucha;1;Opravit;14.8;15.287012;49.938883;2026-09-25
+images/1_netesny_svar_spoj/2111_6ab6404025d943bd0b523303.jpg;2111;2026168;6ab6404025d943bd0b523303;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0.5;15.28705;49.938572;2026-09-25
+images/2_mechanicka_porucha_poskozeni/2112_6ab6406c25d943bd0b523311.jpg;2112;2026168;6ab6406c25d943bd0b523311;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0.8;15.287196;49.938511;2026-09-25
+images/2_mechanicka_porucha_poskozeni/2117_6ab6426525d943bd0b52334f.jpg;2117;2026168;6ab6426525d943bd0b52334f;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;11.4;15.287822;49.938839;2026-09-25
+images/3_spatne_zpracovany_detail/2115_6ab642f525d943bd0b523359.jpg;2115;2026168;6ab642f525d943bd0b523359;3;Špatně zpracovaný detail;2;Mechanická porucha;1;Opravit;17.5;15.287309;49.938849;2026-09-25
+images/2_mechanicka_porucha_poskozeni/2119_6ab6419b25d943bd0b52332d.jpg;2119;2026168;6ab6419b25d943bd0b52332d;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;10.6;15.288334;49.939007;2026-09-25
+images/1_netesny_svar_spoj/2118_6ab6423d25d943bd0b523343.jpg;2118;2026168;6ab6423d25d943bd0b523343;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;1.3;15.287963;49.938818;2026-09-25
+images/2_mechanicka_porucha_poskozeni/2120_6ab641b825d943bd0b523337.jpg;2120;2026168;6ab641b825d943bd0b523337;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0.8;15.288454;49.93907;2026-09-25
+images/6_nevyplneno/2121_6ab6412a25d943bd0b523320.jpg;2121;2026168;6ab6412a25d943bd0b523320;6;Nevyplněno;5;Záplaty;2;Pozorovat;8.1;15.288325;49.938507;2026-09-25
+images/4_necistoty/2122_6a9ab1554a95c43c5817b02c.jpg;2122;2023004;6a9ab1554a95c43c5817b02c;4;Nečistoty;2;Mechanická porucha;1;Opravit;0;15.751474;50.057587;2026-09-04
+images/4_necistoty/2123_6a9ab1974a95c43c5817b03b.jpg;2123;2023004;6a9ab1974a95c43c5817b03b;4;Nečistoty;2;Mechanická porucha;1;Opravit;0;15.751423;50.057637;2026-09-04
+images/4_necistoty/2124_6a9ab45f4a95c43c5817b04a.jpg;2124;2023004;6a9ab45f4a95c43c5817b04a;4;Nečistoty;2;Mechanická porucha;1;Opravit;0;15.751886;50.057545;2026-09-04
+images/4_necistoty/2125_6a9ab49c4a95c43c5817b059.jpg;2125;2023004;6a9ab49c4a95c43c5817b059;4;Nečistoty;2;Mechanická porucha;1;Opravit;0;15.751942;50.057491;2026-09-04
+images/5_degradace_materialu/2126_6a9ab66a4a95c43c5817b06a.jpg;2126;2023004;6a9ab66a4a95c43c5817b06a;5;Degradace materiálu;2;Mechanická porucha;1;Opravit;0;15.75165;50.057526;2026-09-04
+images/1_netesny_svar_spoj/2131_6aaa3bd0bd8f0820410c3499.jpg;2131;2026160;6aaa3bd0bd8f0820410c3499;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.779349;50.198865;2026-09-16
+images/2_mechanicka_porucha_poskozeni/2127_6aa27285948cdb36de979e8e.jpg;2127;202201801;6aa27285948cdb36de979e8e;2;Mechanická porucha/poškození;6;Opraveno;3;Opraveno;0;15.027701;50.776693;2026-09-10
+images/2_mechanicka_porucha_poskozeni/2132_6aaa3c07bd8f0820410c349d.jpg;2132;2026160;6aaa3c07bd8f0820410c349d;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0;15.779349;50.198864;2026-09-16
+images/5_degradace_materialu/2128_6aa272a8948cdb36de979e9b.jpg;2128;202201801;6aa272a8948cdb36de979e9b;5;Degradace materiálu;6;Opraveno;3;Opraveno;0;15.027711;50.776702;2026-09-10
+images/3_spatne_zpracovany_detail/2133_6aaa3db7bd8f0820410c34a1.jpg;2133;2026160;6aaa3db7bd8f0820410c34a1;3;Špatně zpracovaný detail;2;Mechanická porucha;1;Opravit;0;15.779985;50.198904;2026-09-16
+images/2_mechanicka_porucha_poskozeni/2135_6aaa4137bd8f0820410c34bd.jpg;2135;2026160;6aaa4137bd8f0820410c34bd;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0;15.78019;50.199538;2026-09-16
+images/4_necistoty/2129_6aa27359948cdb36de979ea8.jpg;2129;202201801;6aa27359948cdb36de979ea8;4;Nečistoty;2;Mechanická porucha;1;Opravit;0;15.028166;50.776652;2026-09-10
+images/3_spatne_zpracovany_detail/2134_6aaa40aabd8f0820410c34b0.jpg;2134;2026160;6aaa40aabd8f0820410c34b0;3;Špatně zpracovaný detail;2;Mechanická porucha;1;Opravit;0;15.780361;50.199446;2026-09-16
+images/3_spatne_zpracovany_detail/2136_6aaa4162bd8f0820410c34c1.jpg;2136;2026160;6aaa4162bd8f0820410c34c1;3;Špatně zpracovaný detail;2;Mechanická porucha;1;Opravit;0;15.780196;50.199543;2026-09-16
+images/1_netesny_svar_spoj/2138_6aaa455fbd8f0820410c34d5.jpg;2138;2026160;6aaa455fbd8f0820410c34d5;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.780797;50.199149;2026-09-16
+images/1_netesny_svar_spoj/2139_6aaa4613bd8f0820410c34db.jpg;2139;2026160;6aaa4613bd8f0820410c34db;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.78062;50.198872;2026-09-16
+images/1_netesny_svar_spoj/2140_6aaa4946bd8f0820410c34e9.jpg;2140;2026160;6aaa4946bd8f0820410c34e9;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.781041;50.199208;2026-09-16
+images/4_necistoty/2137_6aaa41ecbd8f0820410c34c5.jpg;2137;2026160;6aaa41ecbd8f0820410c34c5;4;Nečistoty;2;Mechanická porucha;1;Opravit;0;15.780492;50.199763;2026-09-16
+images/6_nevyplneno/2142_6aabb132e6b9afb4527f62f7.jpg;2142;202413402;6aabb132e6b9afb4527f62f7;6;Nevyplněno;6;Opraveno;3;Opraveno;0;14.120193;50.118084;
+images/6_nevyplneno/2143_6aabbd81e6b9afb4527f62fe.jpg;2143;202413402;6aabbd81e6b9afb4527f62fe;6;Nevyplněno;6;Opraveno;3;Opraveno;0;14.120342;50.11855;
+images/6_nevyplneno/2141_6aabaa93e6b9afb4527f62dc.jpg;2141;202413402;6aabaa93e6b9afb4527f62dc;6;Nevyplněno;6;Opraveno;3;Opraveno;0;14.121319;50.118425;
+images/6_nevyplneno/2144_6aabc57ae6b9afb4527f6313.jpg;2144;202413402;6aabc57ae6b9afb4527f6313;6;Nevyplněno;6;Opraveno;3;Opraveno;0;14.121344;50.11891;
+images/6_nevyplneno/2145_6aabc780e6b9afb4527f631a.jpg;2145;202413402;6aabc780e6b9afb4527f631a;6;Nevyplněno;6;Opraveno;3;Opraveno;0;14.121142;50.11886;
+images/6_nevyplneno/2175_6aabca2be6b9afb4527f6320.jpg;2175;202413402;6aabca2be6b9afb4527f6320;6;Nevyplněno;6;Opraveno;3;Opraveno;0;14.121153;50.118851;
+images/6_nevyplneno/2176_6aac0af6db2d91e77cb1113b.jpg;2176;202413403;6aac0af6db2d91e77cb1113b;6;Nevyplněno;6;Opraveno;3;Opraveno;0;14.123866;50.118261;
+images/3_spatne_zpracovany_detail/2259_6abce4953606f042ef79095b.jpg;2259;202413403;6abce4953606f042ef79095b;3;Špatně zpracovaný detail;1;Místo k pozorování;2;Pozorovat;0;14.122195;50.119599;2026-09-22
+images/6_nevyplneno/2177_6aac1658db2d91e77cb1114b.jpg;2177;202413403;6aac1658db2d91e77cb1114b;6;Nevyplněno;6;Opraveno;3;Opraveno;0;14.122989;50.119678;
+images/2_mechanicka_porucha_poskozeni/2261_6ab3bccf25d943bd0b522f95.jpg;2261;2025156;6ab3bccf25d943bd0b522f95;2;Mechanická porucha/poškození;6;Opraveno;3;Opraveno;0;18.835733;49.214321;2026-09-23
+images/1_netesny_svar_spoj/2331_6ab6178625d943bd0b5230b4.jpg;2331;2026168;6ab6178625d943bd0b5230b4;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.285057;49.941951;2026-09-25
+images/1_netesny_svar_spoj/2333_6ab61f8125d943bd0b523132.jpg;2333;2026168;6ab61f8125d943bd0b523132;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.28387;49.941907;2026-09-25
+images/4_necistoty/2332_6ab61a1f25d943bd0b5230f8.jpg;2332;2026168;6ab61a1f25d943bd0b5230f8;4;Nečistoty;2;Mechanická porucha;1;Opravit;0;15.285217;49.942819;2026-09-25
+images/1_netesny_svar_spoj/2334_6ab620ac25d943bd0b523141.jpg;2334;2026168;6ab620ac25d943bd0b523141;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.28336;49.941974;2026-09-25
+images/1_netesny_svar_spoj/2336_6ab62ef825d943bd0b5231d8.jpg;2336;2026168;6ab62ef825d943bd0b5231d8;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.282958;49.940754;2026-09-25
+images/1_netesny_svar_spoj/2335_6ab6239825d943bd0b523160.jpg;2335;2026168;6ab6239825d943bd0b523160;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.284959;49.941375;2026-09-25
+images/1_netesny_svar_spoj/2337_6ab6397525d943bd0b523233.jpg;2337;2026168;6ab6397525d943bd0b523233;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.287139;49.939766;2026-09-25
+images/1_netesny_svar_spoj/2338_6ab63c7725d943bd0b523257.jpg;2338;2026168;6ab63c7725d943bd0b523257;1;Netěsný svár/spoj;2;Mechanická porucha;1;Opravit;0;15.287152;49.939358;2026-09-25
+images/6_nevyplneno/2343_6ab640da25d943bd0b52331b.jpg;2343;2025144;6ab640da25d943bd0b52331b;6;Nevyplněno;6;Opraveno;3;Opraveno;0;18.85102;49.185714;2026-09-11
+images/6_nevyplneno/2344_6ab6414625d943bd0b523329.jpg;2344;2025144;6ab6414625d943bd0b523329;6;Nevyplněno;6;Opraveno;3;Opraveno;0;18.850837;49.186346;2026-09-11
+images/2_mechanicka_porucha_poskozeni/2339_6ab63d0425d943bd0b523272.jpg;2339;2026168;6ab63d0425d943bd0b523272;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0;15.286851;49.93932;2026-09-25
+images/2_mechanicka_porucha_poskozeni/2341_6ab63d3325d943bd0b523284.jpg;2341;2026168;6ab63d3325d943bd0b523284;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0;15.286853;49.939325;2026-09-25
+images/2_mechanicka_porucha_poskozeni/2340_6ab63d2025d943bd0b52327b.jpg;2340;2026168;6ab63d2025d943bd0b52327b;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0;15.286852;49.939322;2026-09-25
+images/6_nevyplneno/2346_6abbc1e03606f042ef79090e.jpg;2346;202413402;6abbc1e03606f042ef79090e;6;Nevyplněno;6;Opraveno;3;Opraveno;0;14.120075;50.119412;
+images/6_nevyplneno/2347_6abbc3573606f042ef790916.jpg;2347;202413402;6abbc3573606f042ef790916;6;Nevyplněno;6;Opraveno;3;Opraveno;0;14.120043;50.119523;
+images/6_nevyplneno/2348_6abbc7043606f042ef79091d.jpg;2348;202413402;6abbc7043606f042ef79091d;6;Nevyplněno;6;Opraveno;3;Opraveno;0;14.119887;50.119861;
+images/6_nevyplneno/2351_6abce5793606f042ef79095f.jpg;2351;202413403;6abce5793606f042ef79095f;6;Nevyplněno;1;Místo k pozorování;2;Pozorovat;0;14.122202;50.119594;
+images/2_mechanicka_porucha_poskozeni/2345_6ab6431825d943bd0b523365.jpg;2345;2026168;6ab6431825d943bd0b523365;2;Mechanická porucha/poškození;2;Mechanická porucha;1;Opravit;0;15.287284;49.938862;2026-09-25
+images/6_nevyplneno/2353_6abce5bf3606f042ef790966.jpg;2353;202413403;6abce5bf3606f042ef790966;6;Nevyplněno;1;Místo k pozorování;2;Pozorovat;0;14.122188;50.119596;
+images/6_nevyplneno/2352_6abce5a33606f042ef790962.jpg;2352;202413403;6abce5a33606f042ef790962;6;Nevyplněno;1;Místo k pozorování;2;Pozorovat;0;14.122193;50.119594;
+images/6_nevyplneno/2354_6abce5d73606f042ef79096a.jpg;2354;202413403;6abce5d73606f042ef79096a;6;Nevyplněno;1;Místo k pozorování;2;Pozorovat;0;14.122187;50.119589;
